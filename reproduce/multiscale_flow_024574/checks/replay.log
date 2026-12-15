@@ -1,0 +1,159 @@
+---- prepare ----
+2413 20170103 20261210 fund NAVs 328
+[('H00300', '沪深300全收益指数', 2413), ('H00908', '沪深300能源全收益指数', 2413), ('H00909', '沪深300原材料全收益指数', 2413), ('H00910', '沪深300工业全收益指数', 2413), ('H00911', '沪深300可选消费全收益指数', 2413), ('H00912', '沪深300主要消费全收益指数', 2413), ('H00913', '沪深300医药卫生全收益指数', 2413), ('H00914', '沪深300金融地产全收益指数', 2413), ('H00915', '沪深300信息技术全收益指数', 2413), ('H00916', '沪深300通信服务全收益指数', 2413), ('H00917', '沪深300公用事业全收益指数', 2413), ('600519', '贵州茅台', 2413), ('000858', '五 粮 液', 2413), ('600036', '招商银行', 2413), ('601398', '工商银行', 2413), ('601088', '中国神华', 2339), ('601225', '陕西煤业', 2413), ('600900', '长江电力', 2402), ('600886', '国投电力', 2413), ('000333', '美的集团', 2373), ('000651', '格力电器', 2406)]
+---- assemble ----
+frozen readout {'created_utc': '2026-12-11T05:40:09.060347+00:00', 'observed_day': '20261211', 'truth_pp': -0.847457627118644, 'evaluation': {'lag': {'prediction_pp': 0.31061751571184176, 'absolute_error_pp': 1.1580751428304858, 'hit': False}, 'prior': {'prediction_pp': -0.28690737024627133, 'absolute_error_pp': 0.5605502568723727, 'hit': True}, 'qlib': {'prediction_pp': -0.3840889871327455, 'absolute_error_pp': 0.46336863998589856, 'hit': True}, 'both': {'prediction_pp': -0.012443265267215328, 'absolute_error_pp': 0.8350143618514287, 'hit': True}}, 'later_horizons': 'pending, excluded'}
+flow {'cash_rows': 388, 'valid': 387, 'rejected': {'invalid_ratio': 1}, 'first': np.str_('20250513'), 'last': np.str_('20261211'), 'med_abs_price_and_ratio_delta': [0.0, 4.074440234647092e-07]} all exclusions {'invalid_ratio': 7, 'missing': 199, 'price_conflict': 22, 'turnover_conflict': 29} shocks {'20170101': 130, '20210101': 97, '20240101': 87}
+---- regimes ----
+state Gram [{'0': {'n': 352, 'columns': 281, 'rank': 281, 'min_eigenvalue': 0.00026507547203797547}, '1': {'n': 67, 'columns': 281, 'rank': 66, 'min_eigenvalue': -5.025373148647568e-14}}, {'0': {'n': 529, 'columns': 281, 'rank': 281, 'min_eigenvalue': 0.0008989063471854062}, '1': {'n': 76, 'columns': 281, 'rank': 75, 'min_eigenvalue': -3.1245906486772236e-14}}, {'0': {'n': 578, 'columns': 281, 'rank': 281, 'min_eigenvalue': 0.004979697736765864}, '1': {'n': 83, 'columns': 281, 'rank': 82, 'min_eigenvalue': -2.6151265164444108e-14}}] q 4.728459913541945
+market 0 0 0 [83, 83] 601088 H00916 0.19195201199700074
+source 0 0 0 [69, 108] H00910 601857 0.2471882029492627
+---- placebo ----
+83 578 1.609823385706477e-15 {'key': 'all', 'shock': np.float64(0.08933782149725827), 'calm': np.float64(0.03049301221008786), 'equal_n_lo': np.float64(0.07249010036970263), 'equal_n_median': np.float64(0.07856813394130688), 'equal_n_hi': np.float64(0.08642815371210653), 'equal_n_fraction_at_least_observed': np.float64(0.0075), 'rotated_lo': np.float64(0.07269422384178457), 'rotated_median': np.float64(0.08092911150355939), 'rotated_hi': np.float64(0.09516142700613739), 'rotated_fraction_at_least_observed': np.float64(0.10606060606060606)}
+---- pair_specific ----
+{'critical': 4.742666588140831, 'tests': 14400, 'market': {'range_all': [661, 711], 'min_p_delta': 0.10022494376405898, 'min_p_shock': 0.06123469132716821, 'hits_delta': 0, 'hits_shock': 0, 'hits_both': 0}, 'source': {'range_all': [661, 711], 'min_p_delta': 0.4633841539615096, 'min_p_shock': 0.09597600599850037, 'hits_delta': 0, 'hits_shock': 0, 'hits_both': 0}}
+---- edge_holdout ----
+Frozen -> late, shock days {'n': 24, 'num_positive': 1, 'median_pct': -0.7063657919262778, 'min_pct': -2.855354726335113, 'max_pct': 0.013600508209576923, 'confirmed_positive': 0, 'confirmed_loss': 1} {'n': 24, 'num_positive': 0, 'median_pct': -0.9874798102095128, 'min_pct': -3.5438236855854566, 'max_pct': -0.12415447696774162, 'confirmed_positive': 0, 'confirmed_loss': 3}
+---- moments ----
+fund_reference_5 models 4 valid 173 shocks 27 latest 20261211
+single-thread second count 0.02
+fund_reference_1 models 4 valid 181 shocks 28 latest 20261211
+single-thread second count 0.02
+fund_reference_10 models 4 valid 163 shocks 24 latest 20261211
+single-thread second count 0.02
+fund_reference_20 models 4 valid 143 shocks 20 latest 20261211
+single-thread second count 0.02
+fund_strict_5 models 10 valid 153 shocks 21 latest 20261211
+single-thread second count 0.05
+fund_strict_1 models 10 valid 161 shocks 22 latest 20261211
+single-thread second count 0.04
+fund_strict_10 models 10 valid 143 shocks 18 latest 20261211
+single-thread second count 0.04
+fund_strict_20 models 10 valid 123 shocks 14 latest 20261211
+single-thread second count 0.04
+fund_partial_5 models 10 valid 172 shocks 27 latest 20261211
+single-thread second count 0.05
+fund_same_day_5 models 10 valid 153 shocks 21 latest 20261211
+single-thread second count 0.04
+stock_reference_5 models 4 valid 1251 shocks 154 latest 20261211
+single-thread second count 0.55
+stock_reference_1 models 4 valid 1275 shocks 158 latest 20261211
+single-thread second count 0.56
+stock_reference_10 models 4 valid 1225 shocks 150 latest 20261211
+single-thread second count 0.66
+stock_reference_20 models 4 valid 1175 shocks 142 latest 20261211
+single-thread second count 0.55
+stock_strict_5 models 10 valid 1073 shocks 126 latest 20261211
+single-thread second count 4.62
+stock_strict_1 models 10 valid 1093 shocks 129 latest 20261211
+single-thread second count 4.67
+stock_strict_10 models 10 valid 1048 shocks 122 latest 20261211
+single-thread second count 4.61
+stock_strict_20 models 10 valid 999 shocks 114 latest 20261211
+single-thread second count 4.66
+stock_partial_5 models 10 valid 1242 shocks 152 latest 20261211
+single-thread second count 5.3
+stock_same_day_5 models 10 valid 1075 shocks 127 latest 20261210
+single-thread second count 4.81
+external_strict_5 models 10 valid 1268 shocks 162 latest 20261211
+single-thread second count 1.84
+external_partial_5 models 10 valid 1420 shocks 182 latest 20261211
+single-thread second count 1.99
+external_same_day_5 models 10 valid 1269 shocks 162 latest 20261211
+single-thread second count 1.84
+---- restricted ----
+fund 5 33 [20.32265763 45.64947857  5.23695389]
+fund 1 34 [20.31201119 45.63288877  5.23633429]
+fund 10 32 [20.35319221 45.66563229  5.24083337]
+fund 20 30 [20.39782807 45.71914469  5.2488583 ]
+stock 5 7020 [22.55635288 52.94004592  4.91952138]
+external 5 2600 [23.02426567 54.3686064   4.94385251]
+---- scoring ----
+scored fund reference 5 173 27
+scored fund reference 1 181 28
+scored fund reference 10 163 24
+scored fund reference 20 143 20
+scored fund strict 5 153 21
+scored fund strict 1 161 22
+scored fund strict 10 143 18
+scored fund strict 20 123 14
+scored fund partial 5 172 27
+scored fund same_day 5 153 21
+scored stock reference 5 1251 154
+scored stock reference 1 1275 158
+scored stock reference 10 1225 150
+scored stock reference 20 1175 142
+scored stock strict 5 1073 126
+scored stock strict 1 1093 129
+scored stock strict 10 1048 122
+scored stock strict 20 999 114
+scored stock partial 5 1242 152
+scored stock same_day 5 1075 127
+scored external strict 5 1268 162
+scored external partial 5 1420 182
+scored external same_day 5 1269 162
+largest score disagreement vs archived control 2.842170943040401e-14
+---- mixed_edges ----
+stock 7200 3 {'positive': 7, 'total': 24, 'min_pct': -14.3811541950847, 'median_pct': -3.886706690655284, 'max_pct': 1.715654899886565, 'significant_positive': 0, 'significant_negative': 0} {'positive': 7, 'total': 24, 'min_pct': -13.74015394280288, 'median_pct': -3.5169952603574584, 'max_pct': 0.9742990912416372, 'significant_positive': 0, 'significant_negative': 0}
+external 2400 0 {'positive': 5, 'total': 24, 'min_pct': -4.402117125120819, 'median_pct': -0.5721151065314234, 'max_pct': 0.6979520737499523, 'significant_positive': 0, 'significant_negative': 3} {'positive': 6, 'total': 24, 'min_pct': -3.5301387524012906, 'median_pct': -0.6336894863735121, 'max_pct': 0.3393776611093746, 'significant_positive': 0, 'significant_negative': 4}
+---- stress_edges ----
+stock {'n_columns': 14400, 'max_recomputed_skill_error': 0.0, 'block': 20, 'ratio': {'critical': 8.879763885629146, 'positive_event': 0, 'positive_jump': 0, 'passed': 0}, 'raw': {'critical': 5.029212510395676, 'positive_event': 0, 'positive_jump': 0, 'passed': 0}}
+external {'n_columns': 4800, 'max_recomputed_skill_error': 0.0, 'block': 20, 'ratio': {'critical': 6.866810459402698, 'positive_event': 0, 'positive_jump': 0, 'passed': 0}, 'raw': {'critical': 4.633471517315991, 'positive_event': 0, 'positive_jump': 0, 'passed': 0}}
+---- case_audit ----
+event audit 197 max loss difference 8.526512829121202e-13
+---- fund_shares ----
+validated shares {'first': np.str_('20250512'), 'last': np.str_('20261211'), 'dates': 389, 'changes': 388, 'no_change': 93, 'range_change_pct': [-19.309465913965298, 72.60763784738589], 'shares_vs_report_difference': {'20260630': -33, '20260930': -33}, 'footer': '<table>\n                        <tr><td class="link1"><font color=\'#000\'>说明：T日晚间更新的T日规模仅供参考，以T+1日早间更新的T日规模为准。</font></td></tr>\n                    </table>', 'overlap': 387, 'corr_change_pressure': 0.2831808100752057, 'manifest_sha': '28b26be0ae5a9783c0a0bc7c5094b2a44ee9d6948c69b815a3588c36dede2289'}
+fund_units_5 models 10 valid 173 shocks 27 latest 20261211
+fund_units_1 models 10 valid 181 shocks 28 latest 20261211
+fund_units_10 models 10 valid 163 shocks 24 latest 20261211
+fund_units_20 models 10 valid 143 shocks 20 latest 20261211
+---- fourth ----
+degree 4 fund_strict_5 third check 2.1316282072803006e-14
+degree 4 fund_units_5 third check 2.1316282072803006e-14
+degree 4 fund_strict_1 third check 2.4424906541753444e-15
+degree 4 fund_units_1 third check 1.5987211554602254e-14
+degree 4 fund_strict_10 third check 1.5987211554602254e-14
+degree 4 fund_units_10 third check 2.042810365310288e-14
+degree 4 fund_strict_20 third check 4.4853010194856324e-14
+degree 4 fund_units_20 third check 8.881784197001252e-14
+degree 4 stock_strict_5 third check 1.5631940186722204e-13
+degree 4 external_strict_5 third check 1.7141843500212417e-13
+---- rank_flow ----
+training rank sensitivity fund_units_5
+training rank sensitivity fund_strict_5
+training rank sensitivity stock_strict_5
+training rank sensitivity external_strict_5
+---- supplement_scores ----
+additional fund strict 5 153 32
+additional fund units 5 173 15
+additional fund strict 1 161 16
+additional fund units 1 181 11
+additional fund strict 10 143 16
+additional fund units 10 163 11
+additional fund strict 20 123 16
+additional fund units 20 143 11
+additional stock strict 5 1073 28
+additional external strict 5 1268 24
+---- event_windows ----
+adjusted event contrasts 186 4000 4.215025696785201
+---- sector_increment ----
+industry controls 173 99 99
+---- verify_clock ----
+{'n_fits': 3790, 'training_rows': 894600, 'forecasts': 18503, 'flags': 119906, 'frozen': {'predictions': 2784, 'max_abs_diff_pp': np.float64(1.0658141036401503e-14)}, 'max_label_error': 1.4210854715202004e-14}
+---- verify_solve ----
+fund strict 1 1793 3.4638958368304884e-14
+fund strict 5 3657 9.947598300641403e-14
+fund strict 10 1694 8.171241461241152e-14
+fund strict 20 1584 1.0658141036401503e-13
+fund units 1 1098 5.5067062021407764e-14
+fund units 5 1790 9.947598300641403e-14
+fund units 10 1044 1.2079226507921703e-13
+fund units 20 984 2.7355895326763857e-13
+stock strict 5 10800 6.17284001691587e-14
+external strict 5 3300 1.2079226507921703e-13
+---- verify_stats ----
+{'circular_expansion': 2.498001805406602e-16, 'fund': {'strict': {'n': 153, 'fraction_label_error_pp': 5.284661597215745e-14, 'bootstrap_pair': 'mix4-linear', 'bounds_error': 3.1155633628543455e-15, 'draws': 4000}, 'units': {'n': 173, 'fraction_label_error_pp': 5.284661597215745e-14, 'bootstrap_pair': 'linear-rv', 'bounds_error': 6.106226635438361e-16, 'draws': 4000}}, 'ranking': {'stock': {'n': 1073, 'checks': 28971, 'max_error': 0.0}, 'external': {'n': 1268, 'checks': 34236, 'max_error': 0.0}}, 'slopes': {'n': 7200, 'max_error': np.float64(1.1712852909795402e-14)}, 'synthetic': {'n': 8, 'linear_max': 0.0, 'third_max': 0.0, 'cubic_first': -0.4999999999999999, 'fourth_gram_first': -0.24999999999999994}, 'future_mutation': {'fund': np.str_('20260511'), 'stock': np.str_('20260511'), 'external': np.str_('20260511')}}
+---- freeze ----
+verified locked predictions 2026-12-12T11:58:33.446385+00:00
+---- plot ----
+Matplotlib is building the font cache; this may take a moment.

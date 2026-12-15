@@ -1,0 +1,12 @@
+{
+  "question": "024574 daily total simple return <= -0.02, including the endpoint. 159221 is paired by NAV date.",
+  "exploratory": "The earlier 327 daily pairs have been seen. Rolling splits are chronological replays, not prospectively locked forecasts.",
+  "data": "Frozen official and secondary NAV snapshots through 2026-12-10 in indicator_constraints_024574. Reference training window ends 2026-11-23.",
+  "definition": "X,T = -100 times simple returns (fund,ETF). U,V = -100 times log gross returns. N=U-a-bV. Fit a,b and v=E[N^2] jointly on every resample.",
+  "bands": "Two copies of the previous seven simple-loss features, five paired log moments EU,EU2,EV,EV2,EUV and a,b,v. Shared circular blocks of 5, n=49, B=4000, seed=245741, bootstrap max statistic at .95.",
+  "model": "One-day linear projection with a constant daily loading. EN=EVN=0, EUN=EN2=v, PSD for joint cross moments and split marginal moment matrices. The predictable noise variation is linked to v in expectation. Intraday brackets are unobserved.",
+  "comparison": "Keep the unrestricted nominal joint box, its projection onto seven fund coordinates, and intersection with the earlier seven ranges. Test validity against a constructive attainable distribution and a global majorant.",
+  "coverage": "1000 paths per stationary model. Gaussian, AR(1), common volatility mixture and a shifted future. Check both population-vector containment and tail-bound failures. Paired 49+49 historical windows are diagnostics.",
+  "forecast": "Each window uses only the preceding 49 daily pairs. Compare lagged rolling caps versus fund-only and trailing volatility. Diagnose realized noise orthogonality and squared errors. No tuning on the return being predicted.",
+  "compute": "single BLAS thread, shared index matrix, reusable small semidefinite programs; no polling"
+}

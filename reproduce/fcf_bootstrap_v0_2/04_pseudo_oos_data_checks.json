@@ -1,0 +1,8 @@
+{
+  "official_rows": 185,
+  "expected_trading_days": 185,
+  "no_gaps": true,
+  "start": "2026-02-13",
+  "end": "2026-11-23",
+  "calendar": "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
+}

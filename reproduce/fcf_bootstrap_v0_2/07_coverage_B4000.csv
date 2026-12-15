@@ -1,0 +1,4 @@
+scenario,outer_trials,B,b1,b5,marginal8,joint8_max975,joint8_bonf975,h1_max95,h5_max95
+iid_normal,200,4000,5,10,0.415,0.565,0.565,0.78,0.595
+ar1_phi04,200,4000,5,10,0.315,0.495,0.505,0.695,0.45
+iid_rare_volatility,200,4000,5,10,0.18,0.265,0.255,0.34,0.335

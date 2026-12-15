@@ -1,0 +1,24 @@
+prepare 0.167 0
+assemble 0.884 0
+regimes 1.033 0
+placebo 0.798 0
+pair_specific 1.482 0
+edge_holdout 0.961 0
+moments 34.19 0
+restricted 18.088 0
+scoring 2.858 0
+mixed_edges 2.206 0
+stress_edges 5.792 0
+case_audit 0.485 0
+fund_shares 0.568 0
+fourth 4.018 0
+rank_flow 5.942 0
+supplement_scores 1.088 0
+event_windows 0.543 0
+sector_increment 0.489 0
+verify_clock 0.524 0
+verify_solve 1.519 0
+verify_stats 1.081 0
+freeze 0.404 0
+plot 0.298 0
+seconds 85.473 checked 169 different []

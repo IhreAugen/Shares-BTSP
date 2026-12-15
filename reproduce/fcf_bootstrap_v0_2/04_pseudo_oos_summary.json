@@ -1,0 +1,90 @@
+{
+  "1": {
+    "n_events": 135,
+    "event_count": 2,
+    "observed_frequency": 0.014814814814814815,
+    "first_test": "2026-05-07",
+    "last_test": "2026-11-23",
+    "n_origins": 27,
+    "fixed2": {
+      "average": 0.18679521830982537,
+      "min": 0.0869929990407431,
+      "max": 0.30459005099251973,
+      "events_minus_sum_upper": -23.217354471826425,
+      "number_event_when_bound_lt_005": 0
+    },
+    "fixed4": {
+      "average": 0.0928936970062404,
+      "min": 0.02060658581933015,
+      "max": 0.18113186565193337,
+      "events_minus_sum_upper": -10.540649095842454,
+      "number_event_when_bound_lt_005": 0
+    },
+    "joint2": {
+      "average": 0.3132606483574445,
+      "min": 0.13873230306063875,
+      "max": 0.4828184573346237,
+      "events_minus_sum_upper": -40.290187528255004,
+      "number_event_when_bound_lt_005": 0
+    },
+    "joint4": {
+      "average": 0.2500842957346888,
+      "min": 0.05585947333479661,
+      "max": 0.4564559181391073,
+      "events_minus_sum_upper": -31.76137992418299,
+      "number_event_when_bound_lt_005": 0
+    },
+    "train_event_frequency": {
+      "average": 0.018140589569160998,
+      "min": 0.0,
+      "max": 0.04081632653061224,
+      "events_minus_sum_upper": -0.44897959183673475,
+      "number_event_when_bound_lt_005": 2
+    },
+    "interpretation": "No individual 0/1 outcome can falsify a probability upper bound. Aggregate diagnostics do not establish conditional calibration; rolling fits share training data."
+  },
+  "5": {
+    "n_events": 27,
+    "event_count": 2,
+    "observed_frequency": 0.07407407407407407,
+    "first_test": "2026-05-07",
+    "last_test": "2026-11-23",
+    "n_origins": 27,
+    "fixed2": {
+      "average": 0.2521983291730844,
+      "min": 0.07229620261367725,
+      "max": 0.5367104838524704,
+      "events_minus_sum_upper": -4.809354887673278,
+      "number_event_when_bound_lt_005": 0
+    },
+    "fixed4": {
+      "average": 0.20352956783439305,
+      "min": 0.01154566001302312,
+      "max": 0.5023649572354522,
+      "events_minus_sum_upper": -3.4952983315286126,
+      "number_event_when_bound_lt_005": 0
+    },
+    "joint2": {
+      "average": 0.4861290474865709,
+      "min": 0.12723195382384192,
+      "max": 0.8426135522630249,
+      "events_minus_sum_upper": -11.125484282137414,
+      "number_event_when_bound_lt_005": 0
+    },
+    "joint4": {
+      "average": 0.44624435145181773,
+      "min": 0.0347028255318394,
+      "max": 0.8426135522630249,
+      "events_minus_sum_upper": -10.048597489199079,
+      "number_event_when_bound_lt_005": 0
+    },
+    "train_event_frequency": {
+      "average": 0.07818930041152264,
+      "min": 0.0,
+      "max": 0.2,
+      "events_minus_sum_upper": -0.11111111111111116,
+      "number_event_when_bound_lt_005": 0
+    },
+    "interpretation": "No individual 0/1 outcome can falsify a probability upper bound. Aggregate diagnostics do not establish conditional calibration; rolling fits share training data."
+  }
+}

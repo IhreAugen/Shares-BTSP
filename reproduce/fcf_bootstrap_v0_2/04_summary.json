@@ -1,0 +1,8 @@
+{
+  "steps_completed": [
+    "fund_diagnostics",
+    "coverage_simulation",
+    "pseudo_oos"
+  ],
+  "errors": []
+}

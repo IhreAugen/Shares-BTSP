@@ -1,0 +1,21 @@
+{
+  "n_shock": 83,
+  "n_calm": 578,
+  "reps": 2000,
+  "rotations": 660,
+  "independent_correlation_error": 1.609823385706477e-15,
+  "pooled": {
+    "key": "all",
+    "shock": 0.08933782149725827,
+    "calm": 0.03049301221008786,
+    "equal_n_lo": 0.07249010036970263,
+    "equal_n_median": 0.07856813394130688,
+    "equal_n_hi": 0.08642815371210653,
+    "equal_n_fraction_at_least_observed": 0.0075,
+    "rotated_lo": 0.07269422384178457,
+    "rotated_median": 0.08092911150355939,
+    "rotated_hi": 0.09516142700613739,
+    "rotated_fraction_at_least_observed": 0.10606060606060606
+  },
+  "calibration": "descriptive; dependent pairs and dates"
+}

@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "reference_end": "20261210",
+  "new_observation": "20261211",
+  "primary_horizon": 5,
+  "other_horizons": [
+    1,
+    10,
+    20
+  ],
+  "scales": [
+    1,
+    5,
+    20
+  ],
+  "lead_lags": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    20
+  ],
+  "new_names": [
+    "600188",
+    "600019",
+    "600031",
+    "600690",
+    "600887",
+    "600436",
+    "600016",
+    "002415",
+    "002475",
+    "600011"
+  ],
+  "population": "Main 30 names A/B/C previously used. D = 10 other names fixed before acquiring their histories, shared dates but no use in model design or feature selection. Historical survivors; no claim for China universe. Use identical eligible dates within test. As before require complete return columns within group. Main frozen snapshot ends 2026-12-10. Score previously locked Dec 11 outcomes separately; do not claim new model had been locked then.",
+  "shock": "Main day t abs(H00300 return) >= 1.5 times RMS of preceding 60 daily returns, t excluded from denominator. Secondary source-specific abs(daily return) >= 1.5 trailing RMS. Pair model y=target daily return t+d, x=source today, control for target and market now with separate intercept and slopes per regime. Report change in slope, not just correlation level. 10 sectors x 30 stocks x both directions x 6 delays. Discovery 2017-20, check 2021-23, late 2024-end. Require stable sign for shift and late simultaneous band for slope shift and after-shock slope; separately examine pooled predictions after shocks. Never use output of edge search to fit main model.",
+  "flow": "Sina trade-classified netamount divided by turnover (ratioamount), original decimal ratio. Core flows come from 159221 for fund, each stock for stocks. Compute trailing 1/5/20 means ending t-1. Never interpolate prices or use zero for absent flow. Controls contemporaneous flow (timing diagnostic), no flow, no higher moments. Additional recent-day cross-vendor and event checks.",
+  "model": "Same updates each five trading sessions, 126/252 completed labels, standardized covariance ridge +I. Core prior uses five features as last time, lag uses six offsets, qlib uses six Alpha158 fields. Multiscale linear includes market and sector relative strength versus market, trailing RMS sector, own and market, own return and flow, plus ETF returns/volatility for fund. For each scale with return strength S, RMS V and signed flow F add quadratic S*V,S*F,V*F (third joint moments with Y), then cubic S*V*F (fourth with Y). Center and scale inside each training window. Gram of all retained variables is PSD; triple products imply some moments up to sixth in predictor block. Main estimate is full. Do not tune lags, signs or features by test performance.",
+  "evaluation": "Rolling historical out-of-sample; stock from 2021, primary dates use same momentum availability. Compare fund return correlation, accuracy, RMSE; stock cross-sectional Spearman IC, top quintile minus bottom and equal universe. Report nonoverlapping and one-close delay, pre-/post-2024 stocks and later fund half, shock subsamples. Public matched Qlib subset plus stock momentum, 5/20 reversal and Alpha101 #101. Paired circular resampling by dates 4000 replicates, 20 days, 10 and 40 for sensitivity. Account for search across directions and horizons. No costs or execution assumption.",
+  "drawing_seed": 245741,
+  "low_power": "Single BLAS thread, use raw snapshots, one data transfer at a time, no hyperparameter grid or live polling."
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.13.8 (v3.13.8:a15ae614deb, Oct  7 2025, 08:28:01) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "numpy": "2.4.6",
+  "cvxpy": "1.9.0",
+  "scipy": "1.17.1",
+  "sympy": "1.14.0",
+  "solver": "CLARABEL",
+  "rows": 32,
+  "errors": [],
+  "synthetic_checks": 13
+}

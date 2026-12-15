@@ -1,0 +1,7 @@
+{
+  "after_first_results": true,
+  "shares": "Use SZSE daily shares at close T-1, scaled as daily % change of outstanding shares. Exclude share splits if evidence found. Distinguish from net subscriptions to 024574 and trading imbalance. Check same clock for original 173 days, overlap 153 and remaining 20. Compare a joint specification adding signed pressure and ETF share changes in parallel, sharing only price and price-volatility columns once. Fit all horizons with volume alone, primary 5d for joint.",
+  "fourth": "Check an alternative Gram truncated at total degree 4. Y centered and Y*F are projected together (targets), [1,S,V,F,SV,SF,VF] regressors. Restore a single prediction by orthogonal projection onto [1,F] at prediction time. Use same ridge identity and original windows, compare to original and high order. No outcome-driven tuning. Secondary only.",
+  "stress": "Hold-out pair ratio screen conditional on frozen models uses direct dated loss block resampling, actual ratio on each draw and raw MSE change in addition to linearization. Cases omit 24 September to 18 October 2024, including trades with overlapping inputs or targets. Timing and null tests.",
+  "power": "reused snapshots, single-threaded"
+}

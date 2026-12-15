@@ -1,0 +1,14 @@
+{
+  "exact_focal_moments": true,
+  "upper_verified_on_all_real_numbers": true,
+  "exact_atomic_witness": true,
+  "original_hinge_event_psd_at_witness": true,
+  "n_atoms": 7,
+  "supremum_lower_percent": 0.9649241481585599,
+  "supremum_upper_percent": 0.9649243205286309,
+  "gap_percentage_points": 1.723700709033367e-07,
+  "fixed_model_shape_regressions": 5,
+  "rolling_joint_certificates": 266,
+  "rolling_fourth_certificates": 266,
+  "all_chronological_outcomes": true
+}

@@ -1,0 +1,225 @@
+{
+  "all": {
+    "n": 278,
+    "start": "2025-10-22",
+    "end": "2026-12-10",
+    "hits": 5,
+    "avg_cap": 0.1698196763954589,
+    "avg_psd": 0.16981908123282058,
+    "min_cap": 0.025354379375195496,
+    "max_cap": 0.3722336040976675,
+    "n_below_1pct": 0,
+    "hits_below_1pct": 0,
+    "n_psd_below_1pct": 0
+  },
+  "post_original": {
+    "n": 13,
+    "start": "2026-11-24",
+    "end": "2026-12-10",
+    "hits": 0,
+    "avg_cap": 0.028913105260050184,
+    "avg_psd": 0.028913049020865597,
+    "min_cap": 0.02854460371954,
+    "max_cap": 0.029324894266845956,
+    "n_below_1pct": 0,
+    "hits_below_1pct": 0,
+    "n_psd_below_1pct": 0
+  },
+  "post_previous": {
+    "n": 11,
+    "start": "2026-11-26",
+    "end": "2026-12-10",
+    "hits": 0,
+    "avg_cap": 0.028868799025282967,
+    "avg_psd": 0.02886874253565116,
+    "min_cap": 0.02854460371954,
+    "max_cap": 0.029282065323434553,
+    "n_below_1pct": 0,
+    "hits_below_1pct": 0,
+    "n_psd_below_1pct": 0
+  },
+  "prior_reference": {
+    "n": 217,
+    "full": 26,
+    "fund7": 145,
+    "fund_projected": 153,
+    "etf": 151,
+    "fit": 52,
+    "variance": 54
+  },
+  "adjacent": {
+    "n": 230,
+    "full": 35,
+    "fund7": 73,
+    "fund_projected": 96,
+    "etf": 98,
+    "fit": 94,
+    "variance": 108
+  },
+  "disjoint": {
+    "n": 3,
+    "full": 1,
+    "fund7": 1,
+    "fund_projected": 1,
+    "etf": 1,
+    "fit": 2,
+    "variance": 2
+  },
+  "scores": {
+    "certified_upper": {
+      "auc": 0.495970695970696,
+      "mean_event_day": 0.16532772214625274,
+      "mean_other_day": 0.16990194661980335
+    },
+    "fund7": {
+      "auc": 0.5091575091575091,
+      "mean_event_day": 0.15351817056599346,
+      "mean_other_day": 0.15850950984942175
+    },
+    "projected": {
+      "auc": 0.495970695970696,
+      "mean_event_day": 0.16533259877284623,
+      "mean_other_day": 0.16990469923523424
+    },
+    "trailing_sd": {
+      "auc": 0.39706959706959705,
+      "mean_event_day": 0.9020823989498814,
+      "mean_other_day": 0.9407098144340351
+    },
+    "trailing_rate": {
+      "auc": 0.3758241758241758,
+      "mean_event_day": 0.012244897959183673,
+      "mean_other_day": 0.019286835613366225
+    },
+    "psd": {
+      "auc": 0.495970695970696,
+      "mean_event_day": 0.16532650259288711,
+      "mean_other_day": 0.16990136289289265
+    }
+  },
+  "noise": {
+    "n": 278,
+    "block": 49,
+    "statistics": [
+      "N",
+      "N*(V-training_mean_V)",
+      "N^2-v"
+    ],
+    "means": [
+      0.0006314882278487227,
+      -0.0011157187320949035,
+      7.413506050723614e-05
+    ],
+    "joint_bootstrap_diagnostic": [
+      [
+        -0.0034197046114653106,
+        0.004682681067162756
+      ],
+      [
+        -0.00730386954389769,
+        0.005072432079707883
+      ],
+      [
+        -0.0004454689156481025,
+        0.0005937390366625748
+      ]
+    ],
+    "realized_to_estimated_variance": 1.1473633850412164,
+    "out_of_sample_error_rmse_bp": 2.4025228225031876,
+    "predicted_rms_bp": 2.242936759602536
+  },
+  "diagnostics": [
+    {
+      "day": "2026-07-24",
+      "value": 0.2553149673240797,
+      "status": "optimal_inaccurate",
+      "min_eigen": 0.001754943177887528,
+      "max_band_violation": 6.70241639966207e-12,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "upper_logs": [],
+      "fund_logs": [],
+      "projected_logs": []
+    },
+    {
+      "day": "2026-09-10",
+      "value": 0.056876510704220416,
+      "status": "optimal_inaccurate",
+      "min_eigen": 1.42505890994979e-07,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "upper_logs": [],
+      "fund_logs": [],
+      "projected_logs": []
+    },
+    {
+      "day": "2026-09-14",
+      "value": 0.05647641792819595,
+      "status": "optimal_inaccurate",
+      "min_eigen": 6.226825024484593e-10,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "upper_logs": [],
+      "fund_logs": [],
+      "projected_logs": []
+    },
+    {
+      "day": "2026-09-16",
+      "value": 0.053140913228601004,
+      "status": "optimal_inaccurate",
+      "min_eigen": 1.8715257876964655e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "upper_logs": [],
+      "fund_logs": [],
+      "projected_logs": []
+    },
+    {
+      "day": "2026-09-17",
+      "value": 0.05349777304042403,
+      "status": "optimal_inaccurate",
+      "min_eigen": 3.2607103983761375e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "upper_logs": [],
+      "fund_logs": [],
+      "projected_logs": []
+    }
+  ],
+  "hits": [
+    {
+      "day": "2025-11-21",
+      "loss": 2.3058694859642728,
+      "upper": 0.05269782297884684
+    },
+    {
+      "day": "2026-02-02",
+      "loss": 3.9517914241206853,
+      "upper": 0.17239594802386335
+    },
+    {
+      "day": "2026-03-23",
+      "loss": 2.8618830360846124,
+      "upper": 0.3062358453329518
+    },
+    {
+      "day": "2026-06-23",
+      "loss": 2.267552182163188,
+      "upper": 0.10784467974134576
+    },
+    {
+      "day": "2026-06-26",
+      "loss": 2.2774532131894247,
+      "upper": 0.18746431465425606
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "stage": "data.py",
+    "exit_code": 0,
+    "cpu_seconds": 0.034,
+    "wall_seconds": 0.035,
+    "stdout": "328 matched NAV dates each; 327 paired total returns 0.004991624790619766 0.00499151103565365\n",
+    "stderr": ""
+  },
+  {
+    "stage": "panel.py",
+    "exit_code": 0,
+    "cpu_seconds": 0.063,
+    "wall_seconds": 0.066,
+    "stdout": "original 2026-09-08 2026-11-23 2.4240281837115147 2.721781728147768 [-6.437226394212601e-05, 0.9454791345869816, 4.281899175566676e-05]\nlatest 2026-09-28 2026-12-10 2.4545970527772263 2.7002832994389534 [-7.141039811384793e-05, 0.9457834984747554, 4.170436600131329e-05]\n",
+    "stderr": ""
+  },
+  {
+    "stage": "relaxation.py",
+    "exit_code": 0,
+    "cpu_seconds": 0.677,
+    "wall_seconds": 0.68,
+    "stdout": "original joint fund / PSD / certified 0.02899050363466505 0.028988626087355054 0.02898868483904829 optimal 6.606062918799028e-11 []\noriginal fixed fund / PSD / certified 0.02690026371363956 0.026900262289456835 0.0269002810730197 optimal 1.109902180078701e-10 []\nlatest joint fund / PSD / certified 0.028845193941358472 0.028842196512184864 0.028842250217635593 optimal 4.668123844197787e-11 []\nlatest fixed fund / PSD / certified 0.027132338197848008 0.027132336278676658 0.027132338096108974 optimal 9.453103740750412e-12 []\n",
+    "stderr": ""
+  },
+  {
+    "stage": "calibration.py",
+    "exit_code": 0,
+    "cpu_seconds": 17.057,
+    "wall_seconds": 17.088,
+    "stdout": "iid {'full': 467, 'fund7': 515, 'fund7_projected': 568, 'both_log_and_fit': 858, 'coef_a': 978, 'coef_b': 972, 'noise': 953, 'etf7': 543, 'cap_below_truth': 83, 'n': 1000, 'numeric_completed': 984, 'psd_below_truth': 67, 'caps_below_one_pct': 233, 'average_cap': 0.034175482648673226, 'average_true_p': 0.0019502345407628433, 'full_MC95': [0.43571397547375434, 0.4984808294673215], 'cap_below_truth_MC95': [0.06664893180884159, 0.10185329675556905]} 3\nar1 {'full': 388, 'fund7': 447, 'fund7_projected': 532, 'both_log_and_fit': 741, 'coef_a': 957, 'coef_b': 967, 'noise': 877, 'etf7': 476, 'cap_below_truth': 138, 'n': 1000, 'numeric_completed': 952, 'psd_below_truth': 90, 'caps_below_one_pct': 313, 'average_cap': 0.035218524507058445, 'average_true_p': 0.0019502345407628433, 'full_MC95': [0.35766540403610286, 0.41899607659538873], 'cap_below_truth_MC95': [0.11721358230858081, 0.1609429216112953]} 9\nmixture {'full': 147, 'fund7': 180, 'fund7_projected': 193, 'both_log_and_fit': 558, 'coef_a': 978, 'coef_b': 959, 'noise': 736, 'etf7': 197, 'cap_below_truth': 166, 'n': 1000, 'numeric_completed': 987, 'psd_below_truth': 153, 'caps_below_one_pct': 187, 'average_cap': 0.08679682526731479, 'average_true_p': 0.008950523566635974, 'full_MC95': [0.12561721113351138, 0.17048407987890787], 'cap_below_truth_MC95': [0.1434486615841573, 0.19053678854187728]} 42\n",
+    "stderr": ""
+  },
+  {
+    "stage": "replay.py",
+    "exit_code": 0,
+    "cpu_seconds": 3.716,
+    "wall_seconds": 3.725,
+    "stdout": "{'n': 278, 'start': np.str_('2025-10-22'), 'end': np.str_('2026-12-10'), 'hits': 5, 'avg_cap': 0.1698196763954589, 'avg_psd': 0.16981908123282058, 'min_cap': 0.025354379375195496, 'max_cap': 0.3722336040976675, 'n_below_1pct': 0, 'hits_below_1pct': 0, 'n_psd_below_1pct': 0} {'n': 230, 'full': 35, 'fund7': 73, 'fund_projected': 96, 'etf': 98, 'fit': 94, 'variance': 108} {'certified_upper': {'auc': 0.495970695970696, 'mean_event_day': 0.16532772214625274, 'mean_other_day': 0.16990194661980335}, 'fund7': {'auc': 0.5091575091575091, 'mean_event_day': 0.15351817056599346, 'mean_other_day': 0.15850950984942175}, 'projected': {'auc': 0.495970695970696, 'mean_event_day': 0.16533259877284623, 'mean_other_day': 0.16990469923523424}, 'trailing_sd': {'auc': 0.39706959706959705, 'mean_event_day': 0.9020823989498814, 'mean_other_day': 0.9407098144340351}, 'trailing_rate': {'auc': 0.3758241758241758, 'mean_event_day': 0.012244897959183673, 'mean_other_day': 0.019286835613366225}, 'psd': {'auc': 0.495970695970696, 'mean_event_day': 0.16532650259288711, 'mean_other_day': 0.16990136289289265}} 5\n",
+    "stderr": ""
+  },
+  {
+    "stage": "witness.py",
+    "exit_code": 0,
+    "cpu_seconds": 1.719,
+    "wall_seconds": 1.698,
+    "stdout": "original joint 2.898840055711 2.898868483904829 gap pp 2.8428193828838877e-05 groups 7 v 8.067717551405576e-06\noriginal fixed 2.690023894454027 2.690026371363956 gap pp 2.4769099292443197e-06 groups 7 v 8.067717551405656e-06\nlatest joint 2.884196016827 2.884225021763559 gap pp 2.9004936559495764e-05 groups 7 v 8.80773749202039e-06\nlatest fixed 2.713231047974973 2.713233809610897 gap pp 2.7616359244558852e-06 groups 7 v 8.807737492020302e-06\nSmallest attainable rolling tail pct 2.365818562093047\n",
+    "stderr": ""
+  },
+  {
+    "stage": "verify_factor.py",
+    "exit_code": 0,
+    "cpu_seconds": 5.877,
+    "wall_seconds": 5.89,
+    "stdout": "{'days': 278, 'checked_caps': 834, 'min_feasible_pct': 2.365818562093047, 'auc_optimization_bracket': [0.49304029304029307, 0.5032967032967033], 'guaranteed_wins': 673, 'guaranteed_losses': 678, 'max_box_difference': 2.9203306439740118e-12, 'direct_auc': 0.495970695970696, 'events': 5, 'adjacent_full_hits': 35}\n",
+    "stderr": ""
+  }
+]

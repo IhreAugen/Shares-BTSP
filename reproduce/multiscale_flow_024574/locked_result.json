@@ -1,0 +1,45 @@
+{
+  "024574": {
+    "matched_official_vendor": 329,
+    "last_nav": 1.0413,
+    "prior_nav": 1.0502,
+    "daily_return_pp": -0.847457627118644,
+    "exact_pp": "-50/59"
+  },
+  "159221": {
+    "matched_official_vendor": 329,
+    "last_nav": 1.0906,
+    "prior_nav": 1.1004,
+    "daily_return_pp": -0.8905852417302799,
+    "exact_pp": "-350/393"
+  },
+  "locked_test": {
+    "created_utc": "2026-12-11T05:40:09.060347+00:00",
+    "observed_day": "20261211",
+    "truth_pp": -0.847457627118644,
+    "evaluation": {
+      "lag": {
+        "prediction_pp": 0.31061751571184176,
+        "absolute_error_pp": 1.1580751428304858,
+        "hit": false
+      },
+      "prior": {
+        "prediction_pp": -0.28690737024627133,
+        "absolute_error_pp": 0.5605502568723727,
+        "hit": true
+      },
+      "qlib": {
+        "prediction_pp": -0.3840889871327455,
+        "absolute_error_pp": 0.46336863998589856,
+        "hit": true
+      },
+      "both": {
+        "prediction_pp": -0.012443265267215328,
+        "absolute_error_pp": 0.8350143618514287,
+        "hit": true
+      }
+    },
+    "later_horizons": "pending, excluded"
+  },
+  "old_sha_verified": 9
+}

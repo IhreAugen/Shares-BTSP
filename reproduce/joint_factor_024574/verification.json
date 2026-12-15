@@ -1,0 +1,89 @@
+{
+  "original_joint": {
+    "lower_pct": 2.898840055711,
+    "upper_pct": 2.8988684839048284,
+    "gap_pp": 2.842819382870612e-05
+  },
+  "original_fixed": {
+    "lower_pct": 2.690023894454027,
+    "upper_pct": 2.6900263713639556,
+    "gap_pp": 2.4769099290099584e-06
+  },
+  "latest_joint": {
+    "lower_pct": 2.884196016827,
+    "upper_pct": 2.884225021763559,
+    "gap_pp": 2.9004936559243433e-05
+  },
+  "latest_fixed": {
+    "lower_pct": 2.713231047974973,
+    "upper_pct": 2.713233809610897,
+    "gap_pp": 2.7616359242132052e-06
+  },
+  "sensitivity": [
+    {
+      "block": 3,
+      "seed": 245741,
+      "lower_pct": 2.903046826170029,
+      "upper_pct": 2.903065919569093
+    },
+    {
+      "block": 8,
+      "seed": 245741,
+      "lower_pct": 2.903927388344,
+      "upper_pct": 2.9521062873320503
+    },
+    {
+      "block": 5,
+      "seed": 245742,
+      "lower_pct": 2.8918509424009997,
+      "upper_pct": 2.8918783528845653
+    }
+  ],
+  "rolling": {
+    "days": 278,
+    "checked_caps": 834,
+    "min_feasible_pct": 2.365818562093047,
+    "auc_optimization_bracket": [
+      0.49304029304029307,
+      0.5032967032967033
+    ],
+    "guaranteed_wins": 673,
+    "guaranteed_losses": 678,
+    "max_box_difference": 2.9203306439740118e-12,
+    "direct_auc": 0.495970695970696,
+    "events": 5,
+    "adjacent_full_hits": 35
+  },
+  "coverage": {
+    "iid": {
+      "joint_hits": 467,
+      "cap_failures": 83,
+      "checked_numeric_classifications": 984
+    },
+    "ar1": {
+      "joint_hits": 388,
+      "cap_failures": 138,
+      "checked_numeric_classifications": 952
+    },
+    "mixture": {
+      "joint_hits": 147,
+      "cap_failures": 166,
+      "checked_numeric_classifications": 987
+    },
+    "shift": {
+      "joint_hits": 0,
+      "cap_failures": 943,
+      "checked_numeric_classifications": 984
+    },
+    "noise_shift": {
+      "joint_hits": 0,
+      "cap_failures": 83,
+      "checked_numeric_classifications": 984
+    },
+    "ar1_conditional": {
+      "joint_hits": 318,
+      "cap_failures": 117,
+      "checked_numeric_classifications": 952
+    }
+  }
+}

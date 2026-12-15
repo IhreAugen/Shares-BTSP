@@ -1,0 +1,45 @@
+{
+  "sources": {
+    "official_20261125.html.gz": {
+      "url": "https://www.jsfund.cn/Services/cn/jsp/product/NavHistory.jsp?FundCode=024574&SiteID=1",
+      "sha256_raw": "87ac90606771d03f545f15b72c5065b3aea5f5a71b13226a8d7f682c3ad86795"
+    },
+    "cfi_20261125.html.gz": {
+      "url": "https://quote.cfi.cn/jjjz/177734/024574.html",
+      "sha256_raw": "06c6492795ea44ba6b5b24444f8e931295d537b485edb0ba3ebe2d571ea8b6ba"
+    },
+    "eastmoney_20261125.js.gz": {
+      "url": "https://fund.eastmoney.com/pingzhongdata/024574.js?v=20261125",
+      "sha256_raw": "a5fb61c1441fb67ad5de0664334b0b9fe3b2fd94e95d485f18164a2ad10a8ebb"
+    }
+  },
+  "archival_official_matches": 317,
+  "newest_official": "2026-11-24",
+  "overlap_cfi": 103,
+  "overlap_eastmoney": 318,
+  "first_contiguous": "2025-08-05",
+  "through": "2026-11-24",
+  "contiguous_navs": 316,
+  "gaps": 0,
+  "pre_daily_records": [
+    "2025-07-25",
+    "2025-08-01"
+  ],
+  "new_rows": {
+    "2026-11-24": [
+      "1.0416",
+      "1.0503"
+    ]
+  },
+  "cash_per_unit": {
+    "2025-11-14": "33/10000",
+    "2026-02-13": "27/5000"
+  },
+  "cash_notices": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202511121779734624_1.pdf",
+    "https://pdf.dfcfw.com/pdf/H2_AN202602111819867060_1.pdf"
+  ],
+  "other_retrievals": [
+    "Eastmoney legacy F10DataApi timed out. Successful independent Eastmoney and CFI snapshots included."
+  ]
+}

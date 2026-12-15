@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-12-11T04:49:53.101573+00:00",
+  "latest_close": "2026-12-10",
+  "note": "Historical cut through 2026-12-10 only. Created during the following session, no data for that session provided to the model. Main model key: all. No execution at preceding NAV assumed.",
+  "sha256": {
+    "design.json": "7232f3e80099ce58e13a493f01a6de4fa3e21063bd31283053f94a004ed7fdc2",
+    "forecast.py": "d220e80e3e99848170d83a25f7f9242b06ec1b48902356c46b2cdf58cb872e97",
+    "common.py": "a4b257f444dfa1b9e8e383a7fbe892624ef8f695fb31468fec3666cbcc443780",
+    "prepare.py": "b608c9c20b22449cdac0ee377c33762860a0722dc9da6b2960b8d70e8760595e",
+    "raw/daily.csv": "8734d2c0d6a252e49fad0a51fd651167e1507f1d8f230d99e906020937ee0b4c",
+    "panel.csv": "8dc80679d06552093330b68a334bc5c5ec5b6342e7badda5a04cad7414564b68",
+    "fund_forecasts.csv": "4ac1672966ecd7beb3025b16385c7e22bf9783d5c40bb1b423ba8d8781016e52",
+    "manifest.jsonl": "1a6b5a7aa14673595be6fa296152187fa455925168220057403513d930ddbe67"
+  },
+  "forecast_pp": [
+    {
+      "h": "1",
+      "signal_date": "20261210",
+      "fit_date": "20261209",
+      "train_start": "20260605",
+      "last_label": "20261209",
+      "target_end": "",
+      "realized_pp": "",
+      "own": "-0.08299872950425768",
+      "with_etf": "-0.10039458516180588",
+      "all": "-0.2869073702462711",
+      "mean": "-0.03710191908413547",
+      "momentum": "0.18124582657637056"
+    },
+    {
+      "h": "5",
+      "signal_date": "20261210",
+      "fit_date": "20261208",
+      "train_start": "20260529",
+      "last_label": "20261208",
+      "target_end": "",
+      "realized_pp": "",
+      "own": "-0.4665431927339584",
+      "with_etf": "-0.5320060518265237",
+      "all": "-1.3606694728272548",
+      "mean": "-0.2680935157294615",
+      "momentum": "0.18124582657637056"
+    }
+  ]
+}

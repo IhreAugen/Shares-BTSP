@@ -1,0 +1,18 @@
+{
+  "independent_exact_certificates_replayed": 128,
+  "independent_exact_atomic_witnesses_replayed": 96,
+  "block_sensitivity_certificates_replayed": 40,
+  "oos_certificates_replayed": 216,
+  "rounding_certificates_replayed": 16,
+  "simulated_tail_certificates_replayed": 1200,
+  "checks": [
+    "raw official SHA256 and independent row-by-row HTML parsing",
+    "all stored fund dual coefficients, exact objectives and atomic witnesses",
+    "sensitivity box certificates",
+    "chronological replay exact upper-bound certificates",
+    "NAV rounding sensitivity exact certificates",
+    "simulation trial certificates and reported coverage flags",
+    "public API forced-atom endpoint semantics"
+  ],
+  "errors": []
+}

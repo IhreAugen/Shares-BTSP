@@ -1,0 +1,17 @@
+{
+  "n_columns": 14400,
+  "max_recomputed_skill_error": 0.0,
+  "block": 20,
+  "ratio": {
+    "critical": 8.879763885629146,
+    "positive_event": 0,
+    "positive_jump": 0,
+    "passed": 0
+  },
+  "raw": {
+    "critical": 5.029212510395676,
+    "positive_event": 0,
+    "positive_jump": 0,
+    "passed": 0
+  }
+}

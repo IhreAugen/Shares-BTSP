@@ -1,0 +1,56 @@
+{
+  "status": "Independent official-source reconstruction; original zip, code, bounds.csv, README and original CSV unavailable in the local process.",
+  "official": {
+    "url": "https://www.jsfund.cn/Services/cn/jsp/product/NavHistory.jsp?FundCode=024574&SiteID=1",
+    "sha256_raw": "be58c35c6c95a5f03dadf4de17727b3c1af3f07a37ceab3185a524ae827d13d1",
+    "raw_rows": 317,
+    "retrieved_utc": "2026-11-24T09:29:09.758596+00:00"
+  },
+  "range": [
+    "2026-09-07",
+    "2026-11-23"
+  ],
+  "rows": 50,
+  "expected_exchange_days": 50,
+  "missing_days": [],
+  "extra_days": [],
+  "unique_days": 50,
+  "positive_nav": true,
+  "cumulative_minus_unit_exact": [
+    "87/10000"
+  ],
+  "h1": 49,
+  "h5": 45,
+  "full_history_for_separate_pseudo_oos": [
+    "2025-07-25",
+    "2026-11-23",
+    317
+  ],
+  "cross_check": {
+    "source": {
+      "url": "https://quote.cfi.cn/jjjz/177734/024574.html",
+      "sha256_raw": "7daed29b52c8ac93dad6a87b7903ead8313283d2816f41880be83650afed007e",
+      "raw_rows": 103,
+      "retrieved_utc": "2026-11-24T09:29:09.924113+00:00"
+    },
+    "common_dates": 39,
+    "mismatches": [],
+    "secondary_missing_dates": [
+      "2026-09-07",
+      "2026-09-08",
+      "2026-09-09",
+      "2026-09-10",
+      "2026-09-11",
+      "2026-09-14",
+      "2026-09-15",
+      "2026-09-16",
+      "2026-09-17",
+      "2026-11-11",
+      "2026-11-16"
+    ]
+  },
+  "errors": [],
+  "calendar": "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
+  "dividend_notice": "https://pdf.dfcfw.com/pdf/H2_AN202602111819867060_1.pdf",
+  "dividend_secondary": "https://fundf10.eastmoney.com/fhsp_024574.html"
+}

@@ -1,0 +1,731 @@
+{
+  "024574": {
+    "matched_official_vendor": 329,
+    "last_nav": 1.0413,
+    "prior_nav": 1.0502,
+    "daily_return_pp": -0.847457627118644,
+    "exact_pp": "-50/59"
+  },
+  "159221": {
+    "matched_official_vendor": 329,
+    "last_nav": 1.0906,
+    "prior_nav": 1.1004,
+    "daily_return_pp": -0.8905852417302799,
+    "exact_pp": "-350/393"
+  },
+  "locked_test": {
+    "created_utc": "2026-12-11T05:40:09.060347+00:00",
+    "observed_day": "20261211",
+    "truth_pp": -0.847457627118644,
+    "evaluation": {
+      "lag": {
+        "prediction_pp": 0.31061751571184176,
+        "absolute_error_pp": 1.1580751428304858,
+        "hit": false
+      },
+      "prior": {
+        "prediction_pp": -0.28690737024627133,
+        "absolute_error_pp": 0.5605502568723727,
+        "hit": true
+      },
+      "qlib": {
+        "prediction_pp": -0.3840889871327455,
+        "absolute_error_pp": 0.46336863998589856,
+        "hit": true
+      },
+      "both": {
+        "prediction_pp": -0.012443265267215328,
+        "absolute_error_pp": 0.8350143618514287,
+        "hit": true
+      }
+    },
+    "later_horizons": "pending, excluded"
+  },
+  "old_sha_verified": 9,
+  "D": {
+    "600188": {
+      "name": "兖矿能源",
+      "days": 2414,
+      "missing": [],
+      "max_daily_discrepancy_pp": 0.004998951562177556
+    },
+    "600019": {
+      "name": "宝钢股份",
+      "days": 2395,
+      "missing": [
+        "20170124",
+        "20170125",
+        "20170126",
+        "20170203",
+        "20170206",
+        "20170207",
+        "20170208",
+        "20170209",
+        "20170210",
+        "20170213",
+        "20170214",
+        "20170215",
+        "20170216",
+        "20170217",
+        "20170220",
+        "20170221",
+        "20170222",
+        "20170223",
+        "20170224"
+      ],
+      "max_daily_discrepancy_pp": 0.005000000000002669
+    },
+    "600031": {
+      "name": "三一重工",
+      "days": 2414,
+      "missing": [],
+      "max_daily_discrepancy_pp": 0.005000900652083251
+    },
+    "600690": {
+      "name": "海尔智家",
+      "days": 2412,
+      "missing": [
+        "20200730",
+        "20200731"
+      ],
+      "max_daily_discrepancy_pp": 0.00499898215377112
+    },
+    "600887": {
+      "name": "伊利股份",
+      "days": 2410,
+      "missing": [
+        "20170424",
+        "20170425",
+        "20170426",
+        "20170427"
+      ],
+      "max_daily_discrepancy_pp": 0.005000062579007647
+    },
+    "600436": {
+      "name": "片仔癀",
+      "days": 2414,
+      "missing": [],
+      "max_daily_discrepancy_pp": 0.005000661631206604
+    },
+    "600016": {
+      "name": "民生银行",
+      "days": 2414,
+      "missing": [],
+      "max_daily_discrepancy_pp": 0.004995036728214219
+    },
+    "002415": {
+      "name": "海康威视",
+      "days": 2412,
+      "missing": [
+        "20191008",
+        "20191009"
+      ],
+      "max_daily_discrepancy_pp": 0.004996108707168823
+    },
+    "002475": {
+      "name": "立讯精密",
+      "days": 2413,
+      "missing": [
+        "20170831"
+      ],
+      "max_daily_discrepancy_pp": 0.004996547467078116
+    },
+    "600011": {
+      "name": "华能国际",
+      "days": 2414,
+      "missing": [],
+      "max_daily_discrepancy_pp": 0.004994281357229291
+    }
+  },
+  "flow": {
+    "159221": {
+      "cash_rows": 388,
+      "valid": 387,
+      "rejected": {
+        "invalid_ratio": 1
+      },
+      "first": "20250513",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.074440234647092e-07
+      ]
+    },
+    "600519": {
+      "cash_rows": 2413,
+      "valid": 2408,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.0923045340618414e-07
+      ]
+    },
+    "000858": {
+      "cash_rows": 2413,
+      "valid": 2407,
+      "rejected": {
+        "missing": 5,
+        "invalid_ratio": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.059794876081323e-07
+      ]
+    },
+    "600036": {
+      "cash_rows": 2413,
+      "valid": 2406,
+      "rejected": {
+        "missing": 5,
+        "price_conflict": 1,
+        "turnover_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        1.7578221747638345e-07
+      ]
+    },
+    "601398": {
+      "cash_rows": 2413,
+      "valid": 2407,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.038587369525892e-07
+      ]
+    },
+    "601088": {
+      "cash_rows": 2339,
+      "valid": 2332,
+      "rejected": {
+        "missing": 5,
+        "price_conflict": 2
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.0556591525409136e-07
+      ]
+    },
+    "601225": {
+      "cash_rows": 2413,
+      "valid": 2406,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 2
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.583033988951989e-07
+      ]
+    },
+    "600900": {
+      "cash_rows": 2402,
+      "valid": 2394,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 3
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.4157340185757565e-07
+      ]
+    },
+    "600886": {
+      "cash_rows": 2413,
+      "valid": 2403,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 3,
+        "price_conflict": 2
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.984048136424946e-07
+      ]
+    },
+    "000333": {
+      "cash_rows": 2373,
+      "valid": 2367,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.041858337576864e-07
+      ]
+    },
+    "000651": {
+      "cash_rows": 2406,
+      "valid": 2402,
+      "rejected": {
+        "missing": 4
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.0696035369093266e-07
+      ]
+    },
+    "000568": {
+      "cash_rows": 2413,
+      "valid": 2404,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 1,
+        "invalid_ratio": 2,
+        "price_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.08806684751195e-07
+      ]
+    },
+    "600809": {
+      "cash_rows": 2402,
+      "valid": 2395,
+      "rejected": {
+        "missing": 5,
+        "invalid_ratio": 1,
+        "price_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.836163650072777e-07
+      ]
+    },
+    "601166": {
+      "cash_rows": 2413,
+      "valid": 2406,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 1,
+        "price_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.0258330988307556e-07
+      ]
+    },
+    "600000": {
+      "cash_rows": 2413,
+      "valid": 2406,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 2
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.997721711931912e-07
+      ]
+    },
+    "601857": {
+      "cash_rows": 2413,
+      "valid": 2408,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.6110685883161686e-07
+      ]
+    },
+    "600028": {
+      "cash_rows": 2413,
+      "valid": 2408,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.793374433597174e-07
+      ]
+    },
+    "600104": {
+      "cash_rows": 2413,
+      "valid": 2407,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.562751327845781e-07
+      ]
+    },
+    "601633": {
+      "cash_rows": 2406,
+      "valid": 2400,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.9849221361576426e-07
+      ]
+    },
+    "600585": {
+      "cash_rows": 2413,
+      "valid": 2407,
+      "rejected": {
+        "missing": 5,
+        "price_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.5849010486532773e-07
+      ]
+    },
+    "600801": {
+      "cash_rows": 2411,
+      "valid": 2404,
+      "rejected": {
+        "missing": 5,
+        "price_conflict": 1,
+        "turnover_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.020147437583388e-07
+      ]
+    },
+    "601318": {
+      "cash_rows": 2413,
+      "valid": 2408,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        1.17182714046149e-07
+      ]
+    },
+    "601601": {
+      "cash_rows": 2413,
+      "valid": 2408,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.994043145522097e-07
+      ]
+    },
+    "600030": {
+      "cash_rows": 2396,
+      "valid": 2391,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        1.6736400521022432e-07
+      ]
+    },
+    "601688": {
+      "cash_rows": 2413,
+      "valid": 2406,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 2
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.4606315911511754e-07
+      ]
+    },
+    "000001": {
+      "cash_rows": 2413,
+      "valid": 2407,
+      "rejected": {
+        "missing": 5,
+        "price_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.606040150372358e-07
+      ]
+    },
+    "601328": {
+      "cash_rows": 2413,
+      "valid": 2406,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 2
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.1601183503603423e-07
+      ]
+    },
+    "600276": {
+      "cash_rows": 2413,
+      "valid": 2408,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        2.8157120506716593e-07
+      ]
+    },
+    "000538": {
+      "cash_rows": 2360,
+      "valid": 2352,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 1,
+        "price_conflict": 2
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.869301068437636e-07
+      ]
+    },
+    "000063": {
+      "cash_rows": 2364,
+      "valid": 2358,
+      "rejected": {
+        "missing": 5,
+        "invalid_ratio": 1
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        2.9115643664090474e-07
+      ]
+    },
+    "600050": {
+      "cash_rows": 2318,
+      "valid": 2313,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261210",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.070599204653025e-07
+      ]
+    },
+    "600188": {
+      "cash_rows": 2414,
+      "valid": 2408,
+      "rejected": {
+        "missing": 5,
+        "price_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.9577164435977696e-07
+      ]
+    },
+    "600019": {
+      "cash_rows": 2395,
+      "valid": 2390,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.2904955849937254e-07
+      ]
+    },
+    "600031": {
+      "cash_rows": 2414,
+      "valid": 2409,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        3.4080045548112725e-07
+      ]
+    },
+    "600690": {
+      "cash_rows": 2412,
+      "valid": 2407,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.2848801859451946e-07
+      ]
+    },
+    "600887": {
+      "cash_rows": 2410,
+      "valid": 2405,
+      "rejected": {
+        "missing": 5
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        2.2827363085897723e-07
+      ]
+    },
+    "600436": {
+      "cash_rows": 2414,
+      "valid": 2406,
+      "rejected": {
+        "missing": 5,
+        "price_conflict": 2,
+        "turnover_conflict": 1
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.400734062576239e-07
+      ]
+    },
+    "600016": {
+      "cash_rows": 2414,
+      "valid": 2405,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 4
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.3586290190966714e-07
+      ]
+    },
+    "002415": {
+      "cash_rows": 2412,
+      "valid": 2405,
+      "rejected": {
+        "missing": 5,
+        "price_conflict": 2
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        2.385117038594675e-07
+      ]
+    },
+    "002475": {
+      "cash_rows": 2413,
+      "valid": 2406,
+      "rejected": {
+        "missing": 5,
+        "price_conflict": 1,
+        "invalid_ratio": 1
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        2.717355144440936e-07
+      ]
+    },
+    "600011": {
+      "cash_rows": 2414,
+      "valid": 2405,
+      "rejected": {
+        "missing": 5,
+        "turnover_conflict": 1,
+        "price_conflict": 3
+      },
+      "first": "20170103",
+      "last": "20261211",
+      "med_abs_price_and_ratio_delta": [
+        0.0,
+        4.253884952620801e-07
+      ]
+    }
+  },
+  "rejections": {
+    "invalid_ratio": 7,
+    "missing": 199,
+    "price_conflict": 22,
+    "turnover_conflict": 29
+  },
+  "dates": [
+    "20170103",
+    "20261211",
+    2414
+  ],
+  "sources_new": 107,
+  "new_sources_sha": "acdb8edf747cceabd932d3dd4aec1322c692817ec6094d9ec8eb37e8419fae63",
+  "market_shocks": {
+    "20170101": 130,
+    "20210101": 97,
+    "20240101": 87
+  }
+}

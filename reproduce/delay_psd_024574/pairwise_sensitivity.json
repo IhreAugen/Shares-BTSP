@@ -1,0 +1,68 @@
+{
+  "sector_first": {
+    "min_n": 661,
+    "max_n": 711,
+    "stable": 0,
+    "hits": 0,
+    "min_p": {
+      "sector": "H00911",
+      "stock": "600276",
+      "lag": 20,
+      "direction": "sector_first",
+      "discovery": 0.06305065097520333,
+      "discovery_n": 953,
+      "validation": 0.021843156551307454,
+      "validation_n": 707,
+      "holdout": 0.12224534285823427,
+      "holdout_n": 692,
+      "adj_p": 0.13446638340414896,
+      "lo": -0.010430961559215579,
+      "hi": 0.2549216472756841,
+      "stable": false
+    }
+  },
+  "stock_first": {
+    "min_n": 661,
+    "max_n": 711,
+    "stable": 0,
+    "hits": 0,
+    "min_p": {
+      "sector": "H00909",
+      "stock": "600028",
+      "lag": 10,
+      "direction": "stock_first",
+      "discovery": -0.026287225989834413,
+      "discovery_n": 963,
+      "validation": -0.034998968260023584,
+      "validation_n": 717,
+      "holdout": -0.1187691324074326,
+      "holdout_n": 702,
+      "adj_p": 0.2976755811047238,
+      "lo": -0.25827858364972683,
+      "hi": 0.020740318834861618,
+      "stable": false
+    }
+  },
+  "difference": {
+    "min_n": 661,
+    "max_n": 711,
+    "stable": 0,
+    "hits": 0,
+    "min_p": {
+      "sector": "H00916",
+      "stock": "601857",
+      "lag": 3,
+      "direction": "difference",
+      "discovery": -0.10128757404506604,
+      "discovery_n": 970,
+      "validation": 0.05201231409749554,
+      "validation_n": 724,
+      "holdout": 0.16070147719795536,
+      "holdout_n": 709,
+      "adj_p": 0.1269682579355161,
+      "lo": -0.012935159675582814,
+      "hi": 0.3343381140714935,
+      "stable": false
+    }
+  }
+}

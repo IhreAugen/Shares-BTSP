@@ -1,0 +1,830 @@
+{
+  "seed": 20261125,
+  "analytic_check_max_error": 2.9321753358679814e-12,
+  "counts": {
+    "iid": {
+      "full": 467,
+      "fund7": 515,
+      "fund7_projected": 568,
+      "both_log_and_fit": 858,
+      "coef_a": 978,
+      "coef_b": 972,
+      "noise": 953,
+      "etf7": 543,
+      "cap_below_truth": 83,
+      "n": 1000,
+      "numeric_completed": 984,
+      "psd_below_truth": 67,
+      "caps_below_one_pct": 233,
+      "average_cap": 0.034175482648673226,
+      "average_true_p": 0.0019502345407628433,
+      "full_MC95": [
+        0.43571397547375434,
+        0.4984808294673215
+      ],
+      "cap_below_truth_MC95": [
+        0.06664893180884159,
+        0.10185329675556905
+      ]
+    },
+    "ar1": {
+      "full": 388,
+      "fund7": 447,
+      "fund7_projected": 532,
+      "both_log_and_fit": 741,
+      "coef_a": 957,
+      "coef_b": 967,
+      "noise": 877,
+      "etf7": 476,
+      "cap_below_truth": 138,
+      "n": 1000,
+      "numeric_completed": 952,
+      "psd_below_truth": 90,
+      "caps_below_one_pct": 313,
+      "average_cap": 0.035218524507058445,
+      "average_true_p": 0.0019502345407628433,
+      "full_MC95": [
+        0.35766540403610286,
+        0.41899607659538873
+      ],
+      "cap_below_truth_MC95": [
+        0.11721358230858081,
+        0.1609429216112953
+      ]
+    },
+    "mixture": {
+      "full": 147,
+      "fund7": 180,
+      "fund7_projected": 193,
+      "both_log_and_fit": 558,
+      "coef_a": 978,
+      "coef_b": 959,
+      "noise": 736,
+      "etf7": 197,
+      "cap_below_truth": 166,
+      "n": 1000,
+      "numeric_completed": 987,
+      "psd_below_truth": 153,
+      "caps_below_one_pct": 187,
+      "average_cap": 0.08679682526731479,
+      "average_true_p": 0.008950523566635974,
+      "full_MC95": [
+        0.12561721113351138,
+        0.17048407987890787
+      ],
+      "cap_below_truth_MC95": [
+        0.1434486615841573,
+        0.19053678854187728
+      ]
+    },
+    "shift": {
+      "full": 0,
+      "fund7": 0,
+      "fund7_projected": 0,
+      "both_log_and_fit": 0,
+      "coef_a": 978,
+      "coef_b": 972,
+      "noise": 0,
+      "etf7": 0,
+      "cap_below_truth": 943,
+      "n": 1000,
+      "numeric_completed": 984,
+      "psd_below_truth": 927,
+      "caps_below_one_pct": 233,
+      "average_cap": 0.034175482648673226,
+      "average_true_p": 0.09676734952299856,
+      "full_MC95": [
+        0.0,
+        0.003682083896639526
+      ],
+      "cap_below_truth_MC95": [
+        0.9267772705393374,
+        0.9565464180630414
+      ]
+    },
+    "noise_shift": {
+      "full": 0,
+      "fund7": 515,
+      "fund7_projected": 568,
+      "both_log_and_fit": 0,
+      "coef_a": 978,
+      "coef_b": 972,
+      "noise": 0,
+      "etf7": 544,
+      "cap_below_truth": 83,
+      "n": 1000,
+      "numeric_completed": 984,
+      "psd_below_truth": 67,
+      "caps_below_one_pct": 233,
+      "average_cap": 0.034175482648673226,
+      "average_true_p": 0.0019502345407628433,
+      "full_MC95": [
+        0.0,
+        0.003682083896639526
+      ],
+      "cap_below_truth_MC95": [
+        0.06664893180884159,
+        0.10185329675556905
+      ]
+    },
+    "ar1_conditional": {
+      "full": 318,
+      "fund7": 434,
+      "fund7_projected": 483,
+      "both_log_and_fit": 459,
+      "coef_a": 731,
+      "coef_b": 967,
+      "noise": 963,
+      "etf7": 478,
+      "cap_below_truth": 117,
+      "n": 1000,
+      "numeric_completed": 952,
+      "psd_below_truth": 69,
+      "caps_below_one_pct": 313,
+      "average_cap": 0.035218524507058445,
+      "average_true_p": 0.0020211126183493867,
+      "full_MC95": [
+        0.28920765506392876,
+        0.34786830032820454
+      ],
+      "cap_below_truth_MC95": [
+        0.09772900249506389,
+        0.1385574663902907
+      ]
+    }
+  },
+  "stationary_vectors": {
+    "iid": [
+      -0.0024500300127451033,
+      0.4900420190196709,
+      -0.010805823638266578,
+      0.720682420543062,
+      0.023409781520904893,
+      0.012821127365782559,
+      0.001116236605330112,
+      0.0,
+      0.48999999999999994,
+      0.0,
+      0.5486419753086421,
+      0.5184666666666667,
+      0.0,
+      0.9449999999999998,
+      4.899999999986274e-05,
+      -0.0027432475028894,
+      0.5486946538448205,
+      -0.013547218793313037,
+      0.9035608708550977,
+      0.02945868137947194,
+      0.017461392395375697,
+      0.0027320517056397264
+    ],
+    "ar1": [
+      -0.0024500300127451033,
+      0.4900420190196709,
+      -0.010805823638266578,
+      0.720682420543062,
+      0.023409781520904893,
+      0.012821127365782559,
+      0.001116236605330112,
+      0.0,
+      0.48999999999999994,
+      0.0,
+      0.5486419753086421,
+      0.5184666666666667,
+      0.0,
+      0.9449999999999998,
+      4.899999999986274e-05,
+      -0.0027432475028894,
+      0.5486946538448205,
+      -0.013547218793313037,
+      0.9035608708550977,
+      0.02945868137947194,
+      0.017461392395375697,
+      0.0027320517056397264
+    ],
+    "mixture": [
+      -0.0035527596384838456,
+      0.7108636396565673,
+      -0.09362301810980428,
+      6.278070937422276,
+      0.04276093458213226,
+      0.07265639814193378,
+      0.051275930850867645,
+      0.0,
+      0.7104999999999999,
+      0.0,
+      0.795530864197531,
+      0.7517766666666668,
+      0.0,
+      0.9449999999999998,
+      7.104999999980096e-05,
+      -0.003977979828521768,
+      0.7959867793895884,
+      -0.11739773935787798,
+      7.877821035101321,
+      0.050393874114787546,
+      0.08661761183100566,
+      0.061420674773611884
+    ],
+    "shift": [
+      0.19001923442353813,
+      1.9888569957120081,
+      1.0054188654665641,
+      11.788888930745179,
+      0.24166768774582792,
+      0.3423948251161164,
+      0.22156098124320245,
+      0.2,
+      1.9999999999999998,
+      0.21164021164021166,
+      2.239359480417682,
+      2.1161947089947093,
+      1.0408340855860843e-17,
+      0.945,
+      0.00019599999999986382,
+      0.20046616976784545,
+      2.226204532724315,
+      1.1790652494117777,
+      14.766319784860357,
+      0.2722032463552111,
+      0.41302188777126503,
+      0.2769202645936595
+    ],
+    "noise_shift": [
+      -0.0024500300127451033,
+      0.4900420190196709,
+      -0.010805823638266578,
+      0.720682420543062,
+      0.023409781520904893,
+      0.012821127365782559,
+      0.001116236605330112,
+      0.0,
+      0.48999999999999994,
+      0.0,
+      0.5482030178326474,
+      0.5180518518518518,
+      0.0,
+      0.9450000000000001,
+      0.0004410000000000622,
+      -0.0027410526553250623,
+      0.5482556121067553,
+      -0.01352554826312613,
+      0.9021151783835876,
+      0.029412265291473005,
+      0.01742418643914334,
+      0.0027180537934068383
+    ]
+  },
+  "diagnostics": [
+    {
+      "scenario": "iid",
+      "trial": 460,
+      "cap": 0.001543822638,
+      "certificate_messages": [],
+      "value": 0.0015438238859444451,
+      "status": "optimal_inaccurate",
+      "min_eigen": 0.0002611681142288157,
+      "max_band_violation": 8.953662854541133e-11,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "iid",
+      "trial": 491,
+      "cap": 0.0019626356671427923,
+      "certificate_messages": [],
+      "value": 0.001962634024698992,
+      "status": "optimal_inaccurate",
+      "min_eigen": 2.1199120028423225e-06,
+      "max_band_violation": 3.5092840092176836e-12,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "iid",
+      "trial": 552,
+      "cap": 0.013428608624831457,
+      "certificate_messages": [],
+      "value": 0.01342793006230048,
+      "status": "optimal_inaccurate",
+      "min_eigen": 1.387086047081707e-08,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "ar1",
+      "trial": 130,
+      "cap": 0.08608835198008156,
+      "certificate_messages": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "value": 0.0860883520348051,
+      "status": "optimal",
+      "min_eigen": 0.0003199417816168532,
+      "max_band_violation": 1.860335496761678e-11,
+      "logs": []
+    },
+    {
+      "scenario": "ar1",
+      "trial": 607,
+      "cap": 0.001250671373,
+      "certificate_messages": [],
+      "value": 0.001250672316151283,
+      "status": "optimal_inaccurate",
+      "min_eigen": 0.00031636281035124503,
+      "max_band_violation": 7.719506240830287e-11,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "ar1",
+      "trial": 668,
+      "cap": 0.01775461570085387,
+      "certificate_messages": [],
+      "value": 0.017753404427331858,
+      "status": "optimal_inaccurate",
+      "min_eigen": 1.5079820152456754e-08,
+      "max_band_violation": 2.3264064286099284e-12,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "ar1",
+      "trial": 769,
+      "cap": 0.0056157298894498765,
+      "certificate_messages": [],
+      "value": 0.005615723708100494,
+      "status": "optimal_inaccurate",
+      "min_eigen": 2.870773257616189e-05,
+      "max_band_violation": 4.059953918195136e-10,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "ar1",
+      "trial": 777,
+      "cap": 0.001492190309,
+      "certificate_messages": [],
+      "value": 0.0014921873661259699,
+      "status": "optimal_inaccurate",
+      "min_eigen": 0.00010277421286670758,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "ar1",
+      "trial": 878,
+      "cap": 0.0029777557630000003,
+      "certificate_messages": [],
+      "value": 0.0029777505924401862,
+      "status": "optimal_inaccurate",
+      "min_eigen": 0.0006167177652734999,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 41,
+      "cap": 0.02576057100491118,
+      "certificate_messages": [],
+      "value": 0.0257552864052066,
+      "status": "optimal_inaccurate",
+      "min_eigen": 4.175954199580141e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 48,
+      "cap": 0.04269800278449494,
+      "certificate_messages": [],
+      "value": 0.04269262246903256,
+      "status": "optimal_inaccurate",
+      "min_eigen": -1.4060095970470406e-09,
+      "max_band_violation": 4.69743861863936e-12,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 54,
+      "cap": 0.03295258184920234,
+      "certificate_messages": [],
+      "value": 0.032949018567526835,
+      "status": "optimal_inaccurate",
+      "min_eigen": 2.288932697175077e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 61,
+      "cap": 0.009014482051809923,
+      "certificate_messages": [],
+      "value": 0.009014152810614035,
+      "status": "optimal_inaccurate",
+      "min_eigen": 7.669597156464438e-10,
+      "max_band_violation": 1.1190701143526383e-12,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 66,
+      "cap": 0.023227132904511224,
+      "certificate_messages": [],
+      "value": 0.023225159972857238,
+      "status": "optimal_inaccurate",
+      "min_eigen": 7.209876720485745e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 72,
+      "cap": 0.05984077808208212,
+      "certificate_messages": [],
+      "value": 0.059838557933835905,
+      "status": "optimal_inaccurate",
+      "min_eigen": 2.5693531703271932e-09,
+      "max_band_violation": 2.746344818227442e-13,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 75,
+      "cap": 0.027637483256484102,
+      "certificate_messages": [],
+      "value": 0.027634365973587965,
+      "status": "optimal_inaccurate",
+      "min_eigen": 1.3406194556236342e-10,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 101,
+      "cap": 0.0010417169930000002,
+      "certificate_messages": [],
+      "value": 0.0010417171404501955,
+      "status": "optimal_inaccurate",
+      "min_eigen": 0.002118497998877835,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 106,
+      "cap": 0.032702356429336346,
+      "certificate_messages": [],
+      "value": 0.03269136647286264,
+      "status": "optimal_inaccurate",
+      "min_eigen": 6.824277016176165e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 112,
+      "cap": 0.054234268994030936,
+      "certificate_messages": [],
+      "value": 0.054232169024133706,
+      "status": "optimal_inaccurate",
+      "min_eigen": 4.179655486934122e-10,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 158,
+      "cap": 0.014359834630403112,
+      "certificate_messages": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "value": 0.014358699858440235,
+      "status": "optimal",
+      "min_eigen": 5.989475960459369e-08,
+      "max_band_violation": 0.0,
+      "logs": []
+    },
+    {
+      "scenario": "mixture",
+      "trial": 192,
+      "cap": 0.026008572532146657,
+      "certificate_messages": [],
+      "value": 0.026005109615924636,
+      "status": "optimal_inaccurate",
+      "min_eigen": 8.070132557446405e-10,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 205,
+      "cap": 0.0005807947700000001,
+      "certificate_messages": [],
+      "value": 0.0005807958622649169,
+      "status": "optimal_inaccurate",
+      "min_eigen": 0.0004092205291033227,
+      "max_band_violation": 9.737327524156347e-11,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 229,
+      "cap": 0.02953960791922722,
+      "certificate_messages": [],
+      "value": 0.02953427018969747,
+      "status": "optimal_inaccurate",
+      "min_eigen": 2.110801761701211e-10,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 286,
+      "cap": 0.3380425928133154,
+      "certificate_messages": [],
+      "value": 0.3380425670858372,
+      "status": "optimal_inaccurate",
+      "min_eigen": 0.0007045311427072742,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 288,
+      "cap": 0.02067238961383194,
+      "certificate_messages": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "value": 0.02066837987846567,
+      "status": "optimal",
+      "min_eigen": 6.615176179871748e-08,
+      "max_band_violation": 0.0,
+      "logs": []
+    },
+    {
+      "scenario": "mixture",
+      "trial": 291,
+      "cap": 0.058553839459179975,
+      "certificate_messages": [],
+      "value": 0.05855226202451099,
+      "status": "optimal_inaccurate",
+      "min_eigen": 4.305531703435404e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 318,
+      "cap": 0.03221378618477509,
+      "certificate_messages": [],
+      "value": 0.03221125918871227,
+      "status": "optimal_inaccurate",
+      "min_eigen": 2.8020272305929073e-10,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 393,
+      "cap": 0.023060299381457067,
+      "certificate_messages": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "value": 0.02305552111013577,
+      "status": "optimal",
+      "min_eigen": 5.86370378216416e-09,
+      "max_band_violation": 0.0,
+      "logs": []
+    },
+    {
+      "scenario": "mixture",
+      "trial": 481,
+      "cap": 0.025620774434632905,
+      "certificate_messages": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "value": 0.02561554043118982,
+      "status": "optimal",
+      "min_eigen": 1.4482650085432745e-07,
+      "max_band_violation": 0.0,
+      "logs": []
+    },
+    {
+      "scenario": "mixture",
+      "trial": 593,
+      "cap": 2.3134485000000003e-05,
+      "certificate_messages": [],
+      "value": 2.3134688385395774e-05,
+      "status": "optimal_inaccurate",
+      "min_eigen": 0.0025450312752454953,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 625,
+      "cap": 0.014268158433574986,
+      "certificate_messages": [],
+      "value": 0.014267452061242874,
+      "status": "optimal_inaccurate",
+      "min_eigen": 3.910112802810544e-09,
+      "max_band_violation": 3.670744264105963e-12,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 631,
+      "cap": 0.027651225175292324,
+      "certificate_messages": [],
+      "value": 0.027648104228693612,
+      "status": "optimal_inaccurate",
+      "min_eigen": 6.1398101506118016e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 664,
+      "cap": 0.005130023129827839,
+      "certificate_messages": [],
+      "value": 0.005130000536297091,
+      "status": "optimal_inaccurate",
+      "min_eigen": 2.649816943355846e-06,
+      "max_band_violation": 1.2795120865605192e-12,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 688,
+      "cap": 0.02560319407820748,
+      "certificate_messages": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "value": 0.025598734043047033,
+      "status": "optimal_inaccurate",
+      "min_eigen": 1.5475690001914095e-08,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 714,
+      "cap": 0.021083291409537512,
+      "certificate_messages": [],
+      "value": 0.02108129256578361,
+      "status": "optimal_inaccurate",
+      "min_eigen": 1.0827856509261393e-06,
+      "max_band_violation": 4.5842133214457625e-10,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 735,
+      "cap": 0.1342334567098027,
+      "certificate_messages": [],
+      "value": 0.1342265608890818,
+      "status": "optimal_inaccurate",
+      "min_eigen": 5.4174541380765155e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 748,
+      "cap": 0.02813296279517196,
+      "certificate_messages": [],
+      "value": 0.028129600732783044,
+      "status": "optimal_inaccurate",
+      "min_eigen": 1.9410591648918042e-08,
+      "max_band_violation": 2.6137866177000646e-11,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 752,
+      "cap": 0.03012995819423138,
+      "certificate_messages": [],
+      "value": 0.03012699587381964,
+      "status": "optimal_inaccurate",
+      "min_eigen": 4.40685532752678e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 771,
+      "cap": 0.012564728142248889,
+      "certificate_messages": [],
+      "value": 0.012563463829227975,
+      "status": "optimal_inaccurate",
+      "min_eigen": 8.04100014888069e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 864,
+      "cap": 0.05194610554826425,
+      "certificate_messages": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "value": 0.05193686137162555,
+      "status": "optimal_inaccurate",
+      "min_eigen": 2.58276415047152e-09,
+      "max_band_violation": 0.0,
+      "logs": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ]
+    },
+    {
+      "scenario": "mixture",
+      "trial": 883,
+      "cap": 0.07063680197601103,
+      "certificate_messages": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "value": 0.07063421087154534,
+      "status": "optimal",
+      "min_eigen": 9.949718914646166e-08,
+      "max_band_violation": 0.0,
+      "logs": []
+    },
+    {
+      "scenario": "mixture",
+      "trial": 959,
+      "cap": 0.028137827288650278,
+      "certificate_messages": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "value": 0.028130574695465274,
+      "status": "optimal",
+      "min_eigen": 1.8584570304847005e-08,
+      "max_band_violation": 5.551472476161834e-12,
+      "logs": []
+    }
+  ]
+}

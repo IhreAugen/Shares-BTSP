@@ -1,0 +1,21 @@
+{
+  "fund": {
+    "forecast_dates_checked": 360,
+    "independent_fits": 360,
+    "max_error_pp": 1.84297022087776e-14
+  },
+  "stocks": {
+    "forecast_dates_checked": 2716,
+    "independent_fits": 30,
+    "max_error_pp": 1.4988010832439613e-14,
+    "link_replay_max_diff": 1.4988010832439613e-15
+  },
+  "sectors": {
+    "forecast_dates_checked": 2878,
+    "independent_fits": 32,
+    "max_error_pp": 2.3092638912203256e-14,
+    "link_replay_max_diff": 1.3322676295501878e-15
+  },
+  "fund_labels_exact_input_replay": true,
+  "paired_bootstrap_direct_draws_checked": 22
+}

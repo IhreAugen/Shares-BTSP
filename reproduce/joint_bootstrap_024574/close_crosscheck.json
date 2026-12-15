@@ -1,0 +1,10 @@
+{
+  "source": "https://fund.eastmoney.com/pingzhongdata/024574.js?v=202611252135",
+  "sha256": "852c163e0f39d352424b804c416c2568b4a11170a9b59beb73d8c75334b6616c",
+  "dates": [
+    "2026-11-24",
+    "2026-11-25"
+  ],
+  "unit_and_cumulative_nav_match": true,
+  "return_matches": true
+}

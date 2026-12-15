@@ -1,0 +1,294 @@
+[
+  {
+    "case": "symmetric_two_atom",
+    "c": "-1",
+    "exact": {
+      "closed_le": 0.5,
+      "open_lt": 0.0,
+      "mass_at_threshold": 0.5,
+      "support": [
+        "-1",
+        "1"
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "split_sdp": {
+      "-1": {
+        "value": 0.5000000005787429,
+        "status": "optimal_inaccurate",
+        "min_eigenvalue": -5.997511244386272e-10,
+        "moment_residual": 2.022504386189894e-11
+      },
+      "1": {
+        "value": 0.9999999999989021,
+        "status": "optimal",
+        "min_eigenvalue": -7.658873535397936e-12,
+        "moment_residual": 3.26537905642145e-12
+      }
+    }
+  },
+  {
+    "case": "symmetric_two_atom",
+    "c": "-1/2",
+    "exact": {
+      "closed_le": 0.5,
+      "open_lt": 0.5,
+      "mass_at_threshold": 0.0,
+      "support": [
+        "-1",
+        "1"
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "split_sdp": {
+      "-1": {
+        "value": 0.5000000000878209,
+        "status": "optimal_inaccurate",
+        "min_eigenvalue": -3.700099335770798e-10,
+        "moment_residual": 2.8272384433591924e-12
+      },
+      "1": {
+        "value": 0.5000000001431038,
+        "status": "optimal",
+        "min_eigenvalue": -7.11170180808807e-11,
+        "moment_residual": 8.905765014333156e-12
+      }
+    }
+  },
+  {
+    "case": "symmetric_two_atom",
+    "c": "1",
+    "exact": {
+      "closed_le": 1.0,
+      "open_lt": 0.5,
+      "mass_at_threshold": 0.5,
+      "support": [
+        "-1",
+        "1"
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "split_sdp": {
+      "-1": {
+        "value": 1.0000000000085534,
+        "status": "optimal",
+        "min_eigenvalue": -1.9387835783500404e-10,
+        "moment_residual": 2.0154988789045092e-11
+      },
+      "1": {
+        "value": 0.5000000005929176,
+        "status": "optimal_inaccurate",
+        "min_eigenvalue": -6.0580442997883e-10,
+        "moment_residual": 8.061062928277352e-11
+      }
+    }
+  },
+  {
+    "case": "point_mass",
+    "c": "-1",
+    "exact": {
+      "closed_le": 0.0,
+      "open_lt": 0.0,
+      "mass_at_threshold": 0.0,
+      "support": [
+        "0"
+      ],
+      "weights": [
+        "1"
+      ]
+    },
+    "split_sdp": {
+      "-1": {
+        "value": 9.37576199041702e-12,
+        "status": "optimal",
+        "min_eigenvalue": -7.345220142973404e-12,
+        "moment_residual": 8.880582342016403e-13
+      },
+      "1": {
+        "value": 1.0000000000520533,
+        "status": "optimal",
+        "min_eigenvalue": -6.055664627731276e-11,
+        "moment_residual": 1.1761786287689272e-11
+      }
+    }
+  },
+  {
+    "case": "point_mass",
+    "c": "0",
+    "exact": {
+      "closed_le": 1.0,
+      "open_lt": 0.0,
+      "mass_at_threshold": 1.0,
+      "support": [
+        "0"
+      ],
+      "weights": [
+        "1"
+      ]
+    },
+    "split_sdp": {
+      "-1": {
+        "value": 1.0000000000040241,
+        "status": "optimal",
+        "min_eigenvalue": -2.7149553890680016e-11,
+        "moment_residual": 4.506896862476029e-12
+      },
+      "1": {
+        "value": 1.0000000000040243,
+        "status": "optimal",
+        "min_eigenvalue": -2.714967269130823e-11,
+        "moment_residual": 4.506896862458013e-12
+      }
+    }
+  },
+  {
+    "case": "point_mass",
+    "c": "1",
+    "exact": {
+      "closed_le": 1.0,
+      "open_lt": 1.0,
+      "mass_at_threshold": 0.0,
+      "support": [
+        "0"
+      ],
+      "weights": [
+        "1"
+      ]
+    },
+    "split_sdp": {
+      "-1": {
+        "value": 1.0000000000520592,
+        "status": "optimal",
+        "min_eigenvalue": -6.046633417887672e-11,
+        "moment_residual": 1.1927327608616989e-11
+      },
+      "1": {
+        "value": 9.348940575135614e-12,
+        "status": "optimal",
+        "min_eigenvalue": -7.317268237444712e-12,
+        "moment_residual": 8.974920891820371e-13
+      }
+    }
+  },
+  {
+    "case": "exact_checker",
+    "coeff": [
+      "1",
+      "0",
+      "-2",
+      "0",
+      "1"
+    ],
+    "expected": true,
+    "actual": true
+  },
+  {
+    "case": "exact_checker",
+    "coeff": [
+      "99999999999999/100000000000000",
+      "0",
+      "-2",
+      "0",
+      "1"
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "case": "exact_checker",
+    "coeff": [
+      "1",
+      "0",
+      "-1/1000000000000"
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "case": "exact_checker",
+    "coeff": [
+      "0",
+      "0",
+      "1"
+    ],
+    "expected": true,
+    "actual": true
+  },
+  {
+    "case": "exact_checker",
+    "coeff": [
+      "0",
+      "-1",
+      "1"
+    ],
+    "expected": false,
+    "actual": false
+  },
+  {
+    "case": "normal_second_order",
+    "threshold": -0.5,
+    "analytic": 0.8,
+    "numerical": {
+      "solver_candidate": 0.8000000000201233,
+      "candidate_status": "optimal",
+      "primal": {
+        "value": 0.8000000000138442,
+        "status": "optimal",
+        "min_eigenvalue": -4.724351132548389e-11,
+        "moment_residual": 2.886579864025407e-15
+      },
+      "certificate": {
+        "coeff_rational": [
+          "127999994329/200000000000",
+          "-6400000425239/10000000000000",
+          "100000017747/625000000000"
+        ],
+        "repair_epsilon": "1/100000000000",
+        "objective_float": 0.8000000000402,
+        "objective_exact": "4000000000201/5000000000000",
+        "certified_upper_exact": "4000000000201/5000000000000",
+        "certified_upper": 0.8000000000402001,
+        "exact_nonnegative": true
+      },
+      "cert_minus_primal": 2.6355806426181516e-11
+    }
+  },
+  {
+    "case": "normal_second_order",
+    "threshold": -2.0,
+    "analytic": 0.2,
+    "numerical": {
+      "solver_candidate": 0.19999999992702866,
+      "candidate_status": "optimal",
+      "primal": {
+        "value": 0.19999999996486728,
+        "status": "optimal",
+        "min_eigenvalue": -6.520500805962115e-11,
+        "moment_residual": 0.0
+      },
+      "certificate": {
+        "coeff_rational": [
+          "79999980671/2000000000000",
+          "-1599999842461/10000000000000",
+          "320000023183/2000000000000"
+        ],
+        "repair_epsilon": "1/1000000000",
+        "objective_float": 0.200000001927,
+        "objective_exact": "200000001927/1000000000000",
+        "certified_upper_exact": "200000001927/1000000000000",
+        "certified_upper": 0.20000000192700002,
+        "exact_nonnegative": true
+      },
+      "cert_minus_primal": 1.9621327063124028e-09
+    }
+  }
+]

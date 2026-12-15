@@ -1,0 +1,6 @@
+# Preserve byte-level hashes, including mixed historical CSV newlines.
+reproduce/** -text
+*.gz binary
+*.png binary
+*.md text eol=lf
+reproduce/**/*.md -text

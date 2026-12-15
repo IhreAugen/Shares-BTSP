@@ -1,0 +1,47 @@
+{
+  "circular_expansion": 2.498001805406602e-16,
+  "fund": {
+    "strict": {
+      "n": 153,
+      "fraction_label_error_pp": 5.284661597215745e-14,
+      "bootstrap_pair": "mix4-linear",
+      "bounds_error": 3.1155633628543455e-15,
+      "draws": 4000
+    },
+    "units": {
+      "n": 173,
+      "fraction_label_error_pp": 5.284661597215745e-14,
+      "bootstrap_pair": "linear-rv",
+      "bounds_error": 6.106226635438361e-16,
+      "draws": 4000
+    }
+  },
+  "ranking": {
+    "stock": {
+      "n": 1073,
+      "checks": 28971,
+      "max_error": 0.0
+    },
+    "external": {
+      "n": 1268,
+      "checks": 34236,
+      "max_error": 0.0
+    }
+  },
+  "slopes": {
+    "n": 7200,
+    "max_error": 1.1712852909795402e-14
+  },
+  "synthetic": {
+    "n": 8,
+    "linear_max": 0.0,
+    "third_max": 0.0,
+    "cubic_first": -0.4999999999999999,
+    "fourth_gram_first": -0.24999999999999994
+  },
+  "future_mutation": {
+    "fund": "20260511",
+    "stock": "20260511",
+    "external": "20260511"
+  }
+}

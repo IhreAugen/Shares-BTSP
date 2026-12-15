@@ -1,0 +1,145 @@
+{
+  "simulations": {
+    "iid": {
+      "n": 1000,
+      "true_moments": [
+        -0.0024500300127451038,
+        0.49004201901967104,
+        -0.010805823638266583,
+        0.7206824205430622,
+        0.023409781520904446,
+        0.012821127365396022,
+        0.0011162366049437995,
+        0.004619885118156951
+      ],
+      "true_event": 0.001950234540762843,
+      "counts": {
+        "six": 643,
+        "joint7": 515,
+        "old6_plus_direction": 512,
+        "joint8": 362,
+        "score_moment_in_band": 382,
+        "score_upper_below_true_event": 566
+      }
+    },
+    "ar1": {
+      "n": 1000,
+      "true_moments": [
+        -0.0024500300127451038,
+        0.49004201901967104,
+        -0.010805823638266583,
+        0.7206824205430622,
+        0.023409781520904446,
+        0.012821127365396022,
+        0.0011162366049437995,
+        0.004619885118156951
+      ],
+      "true_event": 0.001950234540762843,
+      "counts": {
+        "six": 541,
+        "joint7": 447,
+        "old6_plus_direction": 439,
+        "joint8": 310,
+        "score_moment_in_band": 341,
+        "score_upper_below_true_event": 610
+      }
+    },
+    "mixture": {
+      "n": 1000,
+      "true_moments": [
+        -0.0035527596384838465,
+        0.7108636396565674,
+        -0.09362301810980428,
+        6.27807093742228,
+        0.042760934582132024,
+        0.07265639814161495,
+        0.05127593085054894,
+        0.012117575983273988
+      ],
+      "true_event": 0.008950523566635973,
+      "counts": {
+        "six": 197,
+        "joint7": 180,
+        "old6_plus_direction": 180,
+        "joint8": 181,
+        "score_moment_in_band": 476,
+        "score_upper_below_true_event": 504
+      }
+    },
+    "shift_after_training": {
+      "n": 1000,
+      "true_moments": [
+        0.19001923442353813,
+        1.9888569957120081,
+        1.005418865466564,
+        11.788888930745179,
+        0.2416676877458373,
+        0.3423948251176723,
+        0.22156098124475362,
+        0.12008977687988205
+      ],
+      "true_event": 0.09676734952299854,
+      "counts": {
+        "six": 0,
+        "joint7": 0,
+        "old6_plus_direction": 0,
+        "joint8": 0,
+        "score_moment_in_band": 0,
+        "score_upper_below_true_event": 998
+      }
+    }
+  },
+  "fund_history": {
+    "finite_pool_returns": 265,
+    "finite_pool_windows": 217,
+    "finite_pool_counts": {
+      "six": 145,
+      "joint7": 145,
+      "old6_plus_direction": 145,
+      "joint8": 145,
+      "score_moment_in_band": 213,
+      "score_upper_below_true_event": 4
+    },
+    "adjacent_windows": {
+      "n": 230,
+      "hits": {
+        "six": 73,
+        "joint7": 73,
+        "old6_plus_direction": 73,
+        "joint8": 74
+      }
+    },
+    "disjoint_pairs": {
+      "n": 3,
+      "hits": {
+        "six": 1,
+        "joint7": 1,
+        "old6_plus_direction": 1,
+        "joint8": 1
+      }
+    },
+    "pre_original": {
+      "n": 216,
+      "events": 5,
+      "sum_score_caps": 21.126452339556657,
+      "zeros": 0,
+      "caps_under_1pct": 0,
+      "events_when_cap_under_1pct": 0
+    },
+    "after_old_study": {
+      "n": 11,
+      "events": 0,
+      "sum_score_caps": 9.486317702434543e-05,
+      "zeros": 0,
+      "caps_under_1pct": 11,
+      "events_when_cap_under_1pct": 0
+    }
+  },
+  "algorithm": {
+    "n": 49,
+    "block": 5,
+    "B": 4000,
+    "seed": 245741,
+    "nominal": 0.95
+  }
+}

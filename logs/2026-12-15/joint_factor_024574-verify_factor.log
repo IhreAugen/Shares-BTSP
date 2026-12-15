@@ -1,0 +1,1 @@
+{'days': 278, 'checked_caps': 834, 'min_feasible_pct': 2.365818562093047, 'auc_optimization_bracket': [0.49304029304029307, 0.5032967032967033], 'guaranteed_wins': 673, 'guaranteed_losses': 678, 'max_box_difference': 2.9203306439740118e-12, 'direct_auc': 0.495970695970696, 'events': 5, 'adjacent_full_hits': 35}

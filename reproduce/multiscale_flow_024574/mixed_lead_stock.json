@@ -1,0 +1,159 @@
+{
+  "early_train": 257,
+  "early_validation": 420,
+  "late_train": 683,
+  "late_test": 602,
+  "market_shocks": 65,
+  "n": 7200,
+  "critical": 4.822454515558926,
+  "event_positive_significant": 31,
+  "jump_positive_significant": 18,
+  "confirmed": 3,
+  "pooled_critical": 4.146244237971218,
+  "pooled_tests": 360,
+  "full_vs_home": {
+    "event": {
+      "positive": 7,
+      "total": 24,
+      "min_pct": -14.3811541950847,
+      "median_pct": -3.886706690655284,
+      "max_pct": 1.715654899886565,
+      "significant_positive": 0,
+      "significant_negative": 0
+    },
+    "calm": {
+      "positive": 1,
+      "total": 24,
+      "min_pct": -4.065758515139484,
+      "median_pct": -1.3230370217633514,
+      "max_pct": 0.03812028644645249,
+      "significant_positive": 0,
+      "significant_negative": 1
+    },
+    "jump": {
+      "positive": 9,
+      "total": 24,
+      "min_pct": -10.615554302334786,
+      "median_pct": -2.027220920897521,
+      "max_pct": 1.999839939699033,
+      "significant_positive": 0,
+      "significant_negative": 0
+    }
+  },
+  "full_vs_linear": {
+    "event": {
+      "positive": 7,
+      "total": 24,
+      "min_pct": -13.74015394280288,
+      "median_pct": -3.5169952603574584,
+      "max_pct": 0.9742990912416372,
+      "significant_positive": 0,
+      "significant_negative": 0
+    },
+    "calm": {
+      "positive": 2,
+      "total": 24,
+      "min_pct": -3.6997009170290918,
+      "median_pct": -1.1016684487760942,
+      "max_pct": 0.005727276432310191,
+      "significant_positive": 0,
+      "significant_negative": 1
+    },
+    "jump": {
+      "positive": 8,
+      "total": 24,
+      "min_pct": -10.535728472645701,
+      "median_pct": -1.8281580289928656,
+      "max_pct": 1.1922505944299666,
+      "significant_positive": 0,
+      "significant_negative": 0
+    }
+  },
+  "third_vs_linear": {
+    "event": {
+      "positive": 8,
+      "total": 24,
+      "min_pct": -3.6785293363844174,
+      "median_pct": -1.2300190841186498,
+      "max_pct": 1.118050854247754,
+      "significant_positive": 0,
+      "significant_negative": 2
+    },
+    "calm": {
+      "positive": 2,
+      "total": 24,
+      "min_pct": -1.9295453982860034,
+      "median_pct": -0.5063691442306228,
+      "max_pct": 0.022403384645741653,
+      "significant_positive": 0,
+      "significant_negative": 6
+    },
+    "jump": {
+      "positive": 11,
+      "total": 24,
+      "min_pct": -2.722928372444189,
+      "median_pct": -0.17508253760002424,
+      "max_pct": 1.0956474696020124,
+      "significant_positive": 0,
+      "significant_negative": 0
+    }
+  },
+  "fourth_vs_third": {
+    "event": {
+      "positive": 6,
+      "total": 24,
+      "min_pct": -10.753201215588959,
+      "median_pct": -2.3590637404303227,
+      "max_pct": 0.7864254168267304,
+      "significant_positive": 0,
+      "significant_negative": 0
+    },
+    "calm": {
+      "positive": 4,
+      "total": 24,
+      "min_pct": -2.607597660589356,
+      "median_pct": -0.6051832898561149,
+      "max_pct": 0.11430929306244231,
+      "significant_positive": 0,
+      "significant_negative": 0
+    },
+    "jump": {
+      "positive": 7,
+      "total": 24,
+      "min_pct": -9.039043221113818,
+      "median_pct": -1.7512891942855657,
+      "max_pct": 0.8178708175652138,
+      "significant_positive": 0,
+      "significant_negative": 0
+    }
+  },
+  "linear_vs_home": {
+    "event": {
+      "positive": 8,
+      "total": 24,
+      "min_pct": -0.8890863413167471,
+      "median_pct": -0.239010357276348,
+      "max_pct": 0.748649897795739,
+      "significant_positive": 0,
+      "significant_negative": 0
+    },
+    "calm": {
+      "positive": 1,
+      "total": 24,
+      "min_pct": -0.6066336594293453,
+      "median_pct": -0.22657920064718118,
+      "max_pct": 0.03239486535762115,
+      "significant_positive": 0,
+      "significant_negative": 4
+    },
+    "jump": {
+      "positive": 14,
+      "total": 24,
+      "min_pct": -0.557202221079911,
+      "median_pct": 0.09100230096881212,
+      "max_pct": 0.8147393913751633,
+      "significant_positive": 0,
+      "significant_negative": 0
+    }
+  }
+}

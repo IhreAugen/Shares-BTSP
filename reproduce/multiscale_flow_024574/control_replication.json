@@ -1,0 +1,42 @@
+{
+  "fund_5": {
+    "n": 173,
+    "compared": 20,
+    "max_abs_error": 1.7763568394002505e-15
+  },
+  "fund_1": {
+    "n": 181,
+    "compared": 20,
+    "max_abs_error": 2.220446049250313e-16
+  },
+  "fund_10": {
+    "n": 163,
+    "compared": 20,
+    "max_abs_error": 3.552713678800501e-15
+  },
+  "fund_20": {
+    "n": 143,
+    "compared": 20,
+    "max_abs_error": 2.842170943040401e-14
+  },
+  "stock_5": {
+    "n": 1251,
+    "compared": 32,
+    "max_abs_error": 0.0
+  },
+  "stock_1": {
+    "n": 1275,
+    "compared": 32,
+    "max_abs_error": 0.0
+  },
+  "stock_10": {
+    "n": 1225,
+    "compared": 32,
+    "max_abs_error": 0.0
+  },
+  "stock_20": {
+    "n": 1175,
+    "compared": 32,
+    "max_abs_error": 0.0
+  }
+}

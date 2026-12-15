@@ -1,0 +1,38 @@
+{
+  "as_of": "20261210",
+  "lags": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    20
+  ],
+  "horizons": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "primary_h": 5,
+  "new_group_C": [
+    "601318",
+    "601601",
+    "600030",
+    "601688",
+    "000001",
+    "601328",
+    "600276",
+    "000538",
+    "000063",
+    "600050"
+  ],
+  "prior": "Use groups A/B from the previous frozen design. All three groups are examples of currently surviving firms, not a point-in-time universe. No replacement based on outcomes. C defined here before fetching the data.",
+  "lead": "10 sector and 30 stock daily returns. Build one common centered Gram stacking current market and current plus future (1,2,3,5,10,20) 40 returns, on full contiguous windows. Partial out market and target own at t. 2017-20 discovery, 2021-23 validation, 2024-end holdout. Require same sign and simultaneous bands excluding zero in final period to claim repeatable pair. Joint 3600 directions plus 1800 asymmetries via circular block influence bootstrap; include all-period post-2020 descriptive check. Same shock dates across all cells.",
+  "forecast": "Standardized daily return at t,t-1,t-2,t-4,t-9,t-19 paired with cumulative future h-day returns. Empirical PSD Gram plus identity ridge on standardized predictors. No selection of lags or edges from the future. Lag endpoints denote days to the first future return. Primary fund: fund, ETF and ten sectors. Primary stock: own plus 10 sectors per stock. Same prior 126/252 rows, step 5, same dates for all methods. Confidence by paired circular date blocks.",
+  "control": "Qlib Alpha158 subset ROC/MA/STD at 5 and 20 days with matched inputs, ridge, dates and targets. Prior five features repeated. Current returns only, target only and stacked Qlib+lags. Extra fund+stocks diagnostic on group B. Stocks also compare published characteristic sorts: ROC5, prior-20-day reversal, approx 12-1 momentum P[t-20]/P[t-250]-1, Alpha101 #101 from daily OHLC. Use same raw price scale for daily Alpha101 if available. Fixed equal-weight top and bottom quintiles. Groups A/B/C and all together.",
+  "timeline": "Run all forecasts chronologically. Stocks evaluate from 2021 with 2024+ as late period. Fund history previously examined, use previous start per horizon plus second half, no claim of untouched future fund data. Primary comparisons lag vs matched Qlib and prior and current. No hyperparameter search. Strict one-close delay and non-overlap diagnostics. Report fund forecast correlation, sign and RMSE and stock rank IC, long short and relative to equal weight before costs.",
+  "block": 20,
+  "draws": 4000,
+  "seed": 245741
+}

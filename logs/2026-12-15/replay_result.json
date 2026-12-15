@@ -1,0 +1,127 @@
+{
+  "python": "3.13.8",
+  "platform": "Darwin",
+  "sequence": [
+    {
+      "job": "prepare",
+      "seconds": 0.167,
+      "status": 0
+    },
+    {
+      "job": "assemble",
+      "seconds": 0.884,
+      "status": 0
+    },
+    {
+      "job": "regimes",
+      "seconds": 1.033,
+      "status": 0
+    },
+    {
+      "job": "placebo",
+      "seconds": 0.798,
+      "status": 0
+    },
+    {
+      "job": "pair_specific",
+      "seconds": 1.482,
+      "status": 0
+    },
+    {
+      "job": "edge_holdout",
+      "seconds": 0.961,
+      "status": 0
+    },
+    {
+      "job": "moments",
+      "seconds": 34.19,
+      "status": 0
+    },
+    {
+      "job": "restricted",
+      "seconds": 18.088,
+      "status": 0
+    },
+    {
+      "job": "scoring",
+      "seconds": 2.858,
+      "status": 0
+    },
+    {
+      "job": "mixed_edges",
+      "seconds": 2.206,
+      "status": 0
+    },
+    {
+      "job": "stress_edges",
+      "seconds": 5.792,
+      "status": 0
+    },
+    {
+      "job": "case_audit",
+      "seconds": 0.485,
+      "status": 0
+    },
+    {
+      "job": "fund_shares",
+      "seconds": 0.568,
+      "status": 0
+    },
+    {
+      "job": "fourth",
+      "seconds": 4.018,
+      "status": 0
+    },
+    {
+      "job": "rank_flow",
+      "seconds": 5.942,
+      "status": 0
+    },
+    {
+      "job": "supplement_scores",
+      "seconds": 1.088,
+      "status": 0
+    },
+    {
+      "job": "event_windows",
+      "seconds": 0.543,
+      "status": 0
+    },
+    {
+      "job": "sector_increment",
+      "seconds": 0.489,
+      "status": 0
+    },
+    {
+      "job": "verify_clock",
+      "seconds": 0.524,
+      "status": 0
+    },
+    {
+      "job": "verify_solve",
+      "seconds": 1.519,
+      "status": 0
+    },
+    {
+      "job": "verify_stats",
+      "seconds": 1.081,
+      "status": 0
+    },
+    {
+      "job": "freeze",
+      "seconds": 0.404,
+      "status": 0
+    },
+    {
+      "job": "plot",
+      "seconds": 0.298,
+      "status": 0
+    }
+  ],
+  "parallel_jobs": 1,
+  "seconds": 85.473,
+  "hash_comparisons": 169,
+  "source_files": 259,
+  "byte_differences": [],
+  "peak_child_rss_mib": 401.95
+}

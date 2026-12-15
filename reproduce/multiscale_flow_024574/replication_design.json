@@ -1,0 +1,6 @@
+{
+  "status": "Secondary idea after the first panel. New names fixed before fetching their price histories. Same calendar and market, not independent time periods. Current survivor samples.",
+  "pairs": [["000568","600809"],["601166","600000"],["601857","600028"],["600104","601633"],["600585","600801"]],
+  "test": "5-session stock sorting. Select the highest contemporaneous correlation peer by the preceding model fit window only. Estimate one-factor residual; score by NEGATIVE last 5-day sum in residual SDs. Reuse the 252-row training history and 5-date refresh. Match original stock panel. Compare to negative 5-day own standardized shock built identically without the peer, own-only and full ridge.",
+  "checks": "2021 onward. Report IC, paired gain versus own shock, spread and delay by one close, using the same held-out dates for the compared scores. Preserve both raw groups. No change to the main trial."
+}

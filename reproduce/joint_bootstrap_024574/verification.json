@@ -1,0 +1,8 @@
+{
+  "literal_bootstrap_and_exact_optima": 5,
+  "max_endpoint_error": 1.9552692798185944e-12,
+  "primary_original_exact": "473594333/15625000000",
+  "primary_trade_date_exact": "7608971799/250000000000",
+  "lock_input_hash_verified": true,
+  "historical_counts_match": true
+}

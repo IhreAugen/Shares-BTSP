@@ -1,0 +1,19 @@
+{
+  "first": "20250512",
+  "last": "20261211",
+  "dates": 389,
+  "changes": 388,
+  "no_change": 93,
+  "range_change_pct": [
+    -19.309465913965298,
+    72.60763784738589
+  ],
+  "shares_vs_report_difference": {
+    "20260630": -33,
+    "20260930": -33
+  },
+  "footer": "<table>\n                        <tr><td class=\"link1\"><font color='#000'>说明：T日晚间更新的T日规模仅供参考，以T+1日早间更新的T日规模为准。</font></td></tr>\n                    </table>",
+  "overlap": 387,
+  "corr_change_pressure": 0.2831808100752057,
+  "manifest_sha": "28b26be0ae5a9783c0a0bc7c5094b2a44ee9d6948c69b815a3588c36dede2289"
+}

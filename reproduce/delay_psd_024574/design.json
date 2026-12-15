@@ -1,0 +1,15 @@
+{
+  "scope": "Exploratory comparison of contemporaneous and lagged association, daily relative-strength selection and 024574 trend prediction. No order simulation or trading.",
+  "end": "20261210",
+  "start": "20170101",
+  "sector_total_return": ["H00908","H00909","H00910","H00911","H00912","H00913","H00914","H00915","H00916","H00917"],
+  "benchmark_total_return": "H00300",
+  "stock_pairs": [["600519","000858"],["600036","601398"],["601088","601225"],["600900","600886"],["000333","000651"]],
+  "selection": "Five familiar same-business pairs, chosen for a correlation sanity check before downloading their full history. Present-day survivors, not a historical investable universe. Use backward adjusted closing prices. No suspension filling.",
+  "discovery": "2017-2020, reserve 2021 onward for historical walk-forward. Original fund history already seen. Only lagged labels observable by the origin are trained.",
+  "features": "Per instrument: 1/5/20-session simple returns, 20-session RMS daily return and daily loss above 1 percentage point. Fund alone compared with fund plus target ETF and 10 sectors.",
+  "algorithm": "Standardize within training window. Joint PSD Gram of signal and forward return. Linear projection with ridge penalty 1 on correlation scale; no parameter search. Main: next day, secondary: 5 days. Compare own history, all instruments, and simple 5-day momentum. Add one full trading day of delay as timing control.",
+  "training": "252 previously completed daily examples for stocks/indices, 126 for the short fund series. Refresh every 5 origins. No future intraday data. All instruments must have daily values throughout each target; skip incomplete signals.",
+  "checks": "Raw synchronous correlations, lag-one cross correlations conditional on target own and market return at t. Screen all 180 directed off-diagonal pairs together. Evaluate held-out mean daily Spearman rank IC and top-2 minus bottom-2 next returns; block-bootstrap date-level comparisons. Fund: return correlation, sign, forecast MSE vs zero/training mean. 4000 paired circular draws, block 20 days, 5 for the short fund series.",
+  "power": "single threaded numerical kernels; offline replay from dated compressed sources"
+}

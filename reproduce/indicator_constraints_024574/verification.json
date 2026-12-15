@@ -1,0 +1,67 @@
+{
+  "exact_majorants_and_witnesses": {
+    "original_six": {
+      "lower_pct": 3.0310037312,
+      "upper_pct": 3.0310037312,
+      "gap_pp": 0.0,
+      "witness_EG": 0.015155018656,
+      "box_replay_max_difference": 1.9512447213543282e-12
+    },
+    "original_plus_direction": {
+      "lower_pct": 2.6449203384412643,
+      "upper_pct": 2.6449206004273993,
+      "gap_pp": 2.6198613525027647e-07,
+      "witness_EG": 0.000648232649,
+      "box_replay_max_difference": 1.9512447213543282e-12
+    },
+    "joint7_projected_six": {
+      "lower_pct": 3.089415044,
+      "upper_pct": 3.089415044,
+      "gap_pp": 0.0,
+      "witness_EG": 0.01544707522,
+      "box_replay_max_difference": 1.9411972029814706e-12
+    },
+    "joint7_direction": {
+      "lower_pct": 2.690026177747949,
+      "upper_pct": 2.6900263633175365,
+      "gap_pp": 1.8556958749820868e-07,
+      "witness_EG": 0.000648232649,
+      "box_replay_max_difference": 1.9411972029814706e-12
+    },
+    "joint8_projected_seven": {
+      "lower_pct": 2.7265995364299336,
+      "upper_pct": 2.726599782462546,
+      "gap_pp": 2.460326126662517e-07,
+      "witness_EG": 0.000739190712,
+      "box_replay_max_difference": 1.8886003871898538e-12
+    },
+    "joint8_all": {
+      "lower_pct": 0.0008634016,
+      "upper_pct": 0.0008634016,
+      "gap_pp": 0.0,
+      "witness_EG": 7.9225730816e-06,
+      "box_replay_max_difference": 1.8886003871898538e-12
+    },
+    "original_plus_direction_and_score": {
+      "lower_pct": 0.0008634016,
+      "upper_pct": 0.0008634016,
+      "gap_pp": 0.0,
+      "witness_EG": 7.9225730816e-06,
+      "box_replay_max_difference": 1.9512447213543282e-12
+    }
+  },
+  "elementary_caps": {
+    "original_plus_direction": {
+      "exact": "37740294443143/1426000000000000",
+      "pct": 2.6465844630535065
+    },
+    "joint7_direction": {
+      "exact": "38383375342653/1426000000000000",
+      "pct": 2.6916813003262976
+    }
+  },
+  "critical_replay_max_error": 4.440892098500626e-16,
+  "tracking_replay_max_error": 2.1180973641676815e-15,
+  "old_six_coverage_counts_reproduced": true,
+  "development_correction": "An integer hinge zero divided by two created a float in rational LP reconstruction. Replaced it with Fraction(0) and reran all cases."
+}

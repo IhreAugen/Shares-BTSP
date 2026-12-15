@@ -1,0 +1,254 @@
+{
+  "delay_psd_024574/extras_1.npz": {
+    "bytes": 605599,
+    "sha256": "53a3899e4bf90a4eba055b5bb8b052cde737571ceb79e4035c1171d2218881bc"
+  },
+  "delay_psd_024574/extras_10.npz": {
+    "bytes": 611299,
+    "sha256": "20ad031701cb59ce9a37a0da2bd3e449f6079b54d37508573bcecdf692e265ac"
+  },
+  "delay_psd_024574/extras_20.npz": {
+    "bytes": 612571,
+    "sha256": "4b56a9d5b0b5ef4f341d0f4463e36167a06123cad255fcff681d89ae64a2e7a1"
+  },
+  "delay_psd_024574/extras_5.npz": {
+    "bytes": 608730,
+    "sha256": "bb23b51279a6619f59a3e34311de45b739347eee86c139e562cd4f3f3bbf0573"
+  },
+  "delay_psd_024574/gram_discovery.npy": {
+    "bytes": 631816,
+    "sha256": "a688cd55af999e19b6b09f8355f629c946d85b9d0c13d8f10a598490627b56ff"
+  },
+  "delay_psd_024574/gram_holdout.npy": {
+    "bytes": 631816,
+    "sha256": "8908f727b043530ce2c911690521b0acde217cac67708b2768923ca8519cf904"
+  },
+  "delay_psd_024574/gram_post2020.npy": {
+    "bytes": 631816,
+    "sha256": "a323ab644acf424106845e9e9b7756e2b72483e632447b225c5422eef3d054cb"
+  },
+  "delay_psd_024574/gram_validation.npy": {
+    "bytes": 631816,
+    "sha256": "fc5916f5b6ab78eb02b3dbd953cb76e1930e5d8cd66a6c8529d90e53463e7c3d"
+  },
+  "delay_psd_024574/stocks_1.npz": {
+    "bytes": 5118862,
+    "sha256": "e9b93fe0227cee728eafee049fd7f1e45f677d0cc89a906812a30cfe6f07dc51"
+  },
+  "delay_psd_024574/stocks_10.npz": {
+    "bytes": 5082611,
+    "sha256": "092c4b7a7f6c6d106c49fcd0618944be66fa7188039d3d1af6be624f2b79261a"
+  },
+  "delay_psd_024574/stocks_20.npz": {
+    "bytes": 5014935,
+    "sha256": "e10873eb3a2c0cfe87c5b71eab07a326b7d4c2fc1c0dff3476a0977376232bd5"
+  },
+  "delay_psd_024574/stocks_5.npz": {
+    "bytes": 5115077,
+    "sha256": "9bcda05fdc33d9c4e1102edbdef9e13938c6f5a8288363915c3f10c988955c53"
+  },
+  "multiscale_flow_024574/aligned.npz": {
+    "bytes": 3427410,
+    "sha256": "7558bef7172b1dffc7a0c6d5e2c1f8262d298481be30b65eefed97f535266838"
+  },
+  "multiscale_flow_024574/external_partial_5.npz": {
+    "bytes": 2442106,
+    "sha256": "eaccb0f1d4da5a1865a6d7bae55b5a5da650bdfee06d186912d1b97e78aea536"
+  },
+  "multiscale_flow_024574/external_same_day_5.npz": {
+    "bytes": 2326524,
+    "sha256": "8d291618a4e3f1d89e99bcdb28a6c2d2f86a8d157316f476a17de388f24d435b"
+  },
+  "multiscale_flow_024574/external_strict_5.npz": {
+    "bytes": 2325696,
+    "sha256": "0590ddf3cd7cc0fc76de36e59ebe56863a15e483ddf780abc97615c17338ad58"
+  },
+  "multiscale_flow_024574/external_strict_5_diagnostics.npz": {
+    "bytes": 495020,
+    "sha256": "f9e08db2d1a7d9a8638b3033eb3e599c99348b403a80898f9b1e598a96069e30"
+  },
+  "multiscale_flow_024574/external_strict_5_gram.npy": {
+    "bytes": 390856,
+    "sha256": "9e534da31307811c6b1834b1d5b36da8463f51c71ea7f00bf84b8383ddc25175"
+  },
+  "multiscale_flow_024574/external_strict_5_lift.npz": {
+    "bytes": 99274,
+    "sha256": "912a7cf1b9eb2020ca8c24699c8da6f9b12f4251ad1565033f608c7cffcfa771"
+  },
+  "multiscale_flow_024574/external_strict_5_rank.npz": {
+    "bytes": 397904,
+    "sha256": "4eb20b39785adedc2bc08e0f0a275ee2cbbadaec6d8ed9322a6d8723dd08303c"
+  },
+  "multiscale_flow_024574/fund_partial_5.npz": {
+    "bytes": 34976,
+    "sha256": "96de425d6532a6c862d3453999f989a3e9147f2a4ab217eadd7e4616b1324f08"
+  },
+  "multiscale_flow_024574/fund_reference_1.npz": {
+    "bytes": 24757,
+    "sha256": "700d6dc253fd8db4709fc369373e6e8367d5aca0bf584ea7f36348dd13669f37"
+  },
+  "multiscale_flow_024574/fund_reference_10.npz": {
+    "bytes": 24517,
+    "sha256": "508e43a1999e051a5a5fa8a5242390f7b2daed40e17d3b6c2fd45d3b3d3101ad"
+  },
+  "multiscale_flow_024574/fund_reference_20.npz": {
+    "bytes": 24014,
+    "sha256": "1459e4367c2a69ec12a84d8aa62c0899dda4866f88d4d5298afa8fc7754bdd7f"
+  },
+  "multiscale_flow_024574/fund_reference_5.npz": {
+    "bytes": 24700,
+    "sha256": "cea3e4c0dd33f76db49e74f947f4ef9de0cd2e0ef752040beab3e488d406e8d0"
+  },
+  "multiscale_flow_024574/fund_same_day_5.npz": {
+    "bytes": 33486,
+    "sha256": "437e7b4d0ee05acb7b472253ace1154cfd5653fd6ee0ce07cc2515a9ff57f487"
+  },
+  "multiscale_flow_024574/fund_strict_1.npz": {
+    "bytes": 33652,
+    "sha256": "d618c7c24850aaf46696c9490d13bf68a27b44b9f9d79ac68d3d307485816c59"
+  },
+  "multiscale_flow_024574/fund_strict_10.npz": {
+    "bytes": 33059,
+    "sha256": "07cc4bd67cb1a265b6174116aabd07222f538118dc97f6b8e46139c3c0010bb9"
+  },
+  "multiscale_flow_024574/fund_strict_10_diagnostics.npz": {
+    "bytes": 7678,
+    "sha256": "c3fbe91041cf3ad54b1d62a52cb2e3f4adeb26eb786eb596fc452874a238fd27"
+  },
+  "multiscale_flow_024574/fund_strict_10_lift.npz": {
+    "bytes": 1545,
+    "sha256": "f0007720c62bdcc3076c5cd50483138b37ff01d6d806016daf5c41f26b710c53"
+  },
+  "multiscale_flow_024574/fund_strict_1_diagnostics.npz": {
+    "bytes": 7944,
+    "sha256": "e93f41c9db1d9f69ce7c7ee79c1a36d6f3be6ed04e27794f9cb3f463d896846d"
+  },
+  "multiscale_flow_024574/fund_strict_1_lift.npz": {
+    "bytes": 1605,
+    "sha256": "f713cebeb20d269da51fe2922e8fbfd1a818444cecdc74379b2347b961c99111"
+  },
+  "multiscale_flow_024574/fund_strict_20.npz": {
+    "bytes": 32124,
+    "sha256": "ba5aeed1d20d5a3bc8c740c4fa9ea635fa17849c4efd6dddb827a5b82e791473"
+  },
+  "multiscale_flow_024574/fund_strict_20_diagnostics.npz": {
+    "bytes": 7306,
+    "sha256": "404b5e057b3cba4991c6ea9771f44643b4be5a95a378b094a73f69b5ea329930"
+  },
+  "multiscale_flow_024574/fund_strict_20_lift.npz": {
+    "bytes": 1473,
+    "sha256": "15cc89565364b9b334d1bbb4cb4d902ed840c1c690d6e3ae51d4f0569f1f1c95"
+  },
+  "multiscale_flow_024574/fund_strict_5.npz": {
+    "bytes": 33472,
+    "sha256": "fb67b60c3d0d755b78803dba7317559978fec42291c2497371751fa142bc98a2"
+  },
+  "multiscale_flow_024574/fund_strict_5_diagnostics.npz": {
+    "bytes": 7821,
+    "sha256": "34a8920447abd747e2c0c13e7606046f66a21eceac918e90f5c21182891b0599"
+  },
+  "multiscale_flow_024574/fund_strict_5_gram.npy": {
+    "bytes": 457096,
+    "sha256": "268ff5713f37ae91af5591429b2ee5b71ff3355734512fca7449967331b534db"
+  },
+  "multiscale_flow_024574/fund_strict_5_lift.npz": {
+    "bytes": 14127,
+    "sha256": "cb6b28e7a1d84e2c2a90291b52166a0859ecc4eea7a7dc9407ad2384b9d061d4"
+  },
+  "multiscale_flow_024574/fund_strict_5_rank.npz": {
+    "bytes": 6287,
+    "sha256": "2c401f3e7d4343fb041584af6391f18b9b4845e69016e807edd2b304faacd1dc"
+  },
+  "multiscale_flow_024574/fund_units_1.npz": {
+    "bytes": 34565,
+    "sha256": "a5c440c4c870a7ecf574243b1af512bdfdd4191222fbdaa3352783a522ab147c"
+  },
+  "multiscale_flow_024574/fund_units_10.npz": {
+    "bytes": 34013,
+    "sha256": "5d691c7326f6f1edc6e8ad71a4608063b728a078a47b3cffa2b813641311ced4"
+  },
+  "multiscale_flow_024574/fund_units_10_lift.npz": {
+    "bytes": 1701,
+    "sha256": "a15795f587f7b28e4fd657a3feab3fd3808814b7cd8ab2f968e1cdbdcf0cfa3c"
+  },
+  "multiscale_flow_024574/fund_units_1_lift.npz": {
+    "bytes": 1752,
+    "sha256": "57c681f0bb3119bb43a1c2e5a24cc9c672099842777664b721e8fea3b075b5e4"
+  },
+  "multiscale_flow_024574/fund_units_20.npz": {
+    "bytes": 32990,
+    "sha256": "906d1bb92c7488ea4d6d0ee59ef30c87868ab73196a8f9f554a6d406db3b1a04"
+  },
+  "multiscale_flow_024574/fund_units_20_lift.npz": {
+    "bytes": 1615,
+    "sha256": "3dd7f3b9b2d210f684a1f3f97c2e18e48907ead85f637737fc5c5d7190159284"
+  },
+  "multiscale_flow_024574/fund_units_5.npz": {
+    "bytes": 34385,
+    "sha256": "505185b7729444088c86c6dd9dda5cddba23727412b63ae7a2480db26754335e"
+  },
+  "multiscale_flow_024574/fund_units_5_lift.npz": {
+    "bytes": 1728,
+    "sha256": "0b921c7918b12f6426f804653a8e4fcf0a85413f1b3c4380e855cc69f2c263bc"
+  },
+  "multiscale_flow_024574/fund_units_5_rank.npz": {
+    "bytes": 6893,
+    "sha256": "fcf676998cebb5965c22706ea887cf3d73f576a5cd6d9dd00d62242d87d4d130"
+  },
+  "multiscale_flow_024574/stock_partial_5.npz": {
+    "bytes": 6846629,
+    "sha256": "b839038148da932d2ba04010ac8d024eb0086b88fdd14d0319f780d02e2665bc"
+  },
+  "multiscale_flow_024574/stock_reference_1.npz": {
+    "bytes": 5041728,
+    "sha256": "6c901435d867c083a033e53c4d8d5fc87fb9d5cc7269c216f3f555ed6a62cd82"
+  },
+  "multiscale_flow_024574/stock_reference_10.npz": {
+    "bytes": 5003703,
+    "sha256": "fa2ab6eafbd9fb54815464266a91070190cc8578d849bda3c4fed53fc256b561"
+  },
+  "multiscale_flow_024574/stock_reference_20.npz": {
+    "bytes": 4932907,
+    "sha256": "76eda0bf70504e366b7d0af67afc50b86467c23e45dd0bb7d1b14fe684ea424b"
+  },
+  "multiscale_flow_024574/stock_reference_5.npz": {
+    "bytes": 5037021,
+    "sha256": "0b5022f2b9354a6343479549e042283ad92aadc0acc07105665a13541e44dada"
+  },
+  "multiscale_flow_024574/stock_same_day_5.npz": {
+    "bytes": 6435115,
+    "sha256": "f2331a75ae049bed52ca83607e9dbbddba0400b8696cbd139de9ea7da8441e8f"
+  },
+  "multiscale_flow_024574/stock_strict_1.npz": {
+    "bytes": 6429821,
+    "sha256": "51425f8252fb8c31368074cc036242bb51a8f67d7d544e21d36a308d64be88e8"
+  },
+  "multiscale_flow_024574/stock_strict_10.npz": {
+    "bytes": 6407093,
+    "sha256": "8ebecc33861ee1bedca84d106f661d59fca0f5a0186162324b9d7a1eec4c7309"
+  },
+  "multiscale_flow_024574/stock_strict_20.npz": {
+    "bytes": 6336790,
+    "sha256": "b4dd085b9959d1b119ac58e937f89916055b02c09f67354b2b5097fa986b55f8"
+  },
+  "multiscale_flow_024574/stock_strict_5.npz": {
+    "bytes": 6435033,
+    "sha256": "130e92f19b09cac91a5435553423b85ee9577183e015a53553a70da5025a197f"
+  },
+  "multiscale_flow_024574/stock_strict_5_diagnostics.npz": {
+    "bytes": 1302598,
+    "sha256": "b9288441c59fd1b0d3d5ff1283c7685528f73b99c410e1610fefe66b8d9e9f16"
+  },
+  "multiscale_flow_024574/stock_strict_5_gram.npy": {
+    "bytes": 390856,
+    "sha256": "f2148e072a153ffdd7d82e73bfdec04f1b47bfa2db6452b3727cfc520fbece27"
+  },
+  "multiscale_flow_024574/stock_strict_5_lift.npz": {
+    "bytes": 261257,
+    "sha256": "502a0046470f411551b3073485b7b754deef0e782e44cbdf2c82898d5e09b8ff"
+  },
+  "multiscale_flow_024574/stock_strict_5_rank.npz": {
+    "bytes": 1047338,
+    "sha256": "d112221dff9b111ce9902dc00cf97fb6c6e528e201052b25bc9af94e767dda17"
+  }
+}

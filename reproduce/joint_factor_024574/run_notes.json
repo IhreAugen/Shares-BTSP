@@ -1,0 +1,7 @@
+{
+  "development": [
+    "Setting a lower shell scheduling priority with nice was not permitted. BLAS and OMP limits are set to one in six_bootstrap.py before NumPy import. No parallel simulations.",
+    "First calibration run failed saving a NumPy integer count after the IID loop. Converted each comparison to a Python integer and reran calibration from the original seeds.",
+    "The initial verification found one rolling band mismatch above the 2e-10 absolute tolerance: the ETF fourth moment on 2026-09-10 differed by 2.77268e-10. Subtracting two similar large second moments in the residual variance affected the shared critical value. Replaced the empirical regression by the algebraically identical projection of U-V on V, kept the verifier at U-0.95V and the same tolerance, and reran all stages."
+  ]
+}

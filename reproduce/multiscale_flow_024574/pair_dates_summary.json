@@ -1,0 +1,26 @@
+{
+  "critical": 4.742666588140831,
+  "tests": 14400,
+  "market": {
+    "range_all": [
+      661,
+      711
+    ],
+    "min_p_delta": 0.10022494376405898,
+    "min_p_shock": 0.06123469132716821,
+    "hits_delta": 0,
+    "hits_shock": 0,
+    "hits_both": 0
+  },
+  "source": {
+    "range_all": [
+      661,
+      711
+    ],
+    "min_p_delta": 0.4633841539615096,
+    "min_p_shock": 0.09597600599850037,
+    "hits_delta": 0,
+    "hits_shock": 0,
+    "hits_both": 0
+  }
+}

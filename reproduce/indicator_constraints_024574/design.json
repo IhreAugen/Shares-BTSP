@@ -1,0 +1,15 @@
+{
+  "focal_nav_start": "2026-09-07",
+  "focal_nav_end": "2026-11-23",
+  "target": "024574 total simple return <= -0.02, inclusive",
+  "units": "X = -100 times simple return; H = (X-1)_+",
+  "direction": "G = H^2 - 0.5 H",
+  "bounded_score": "Y = min(1, ((X-1.5)_+/0.5)^2)",
+  "rationale": "The half-point is the midpoint of the original 1 to 2 percentage point gap. These exploratory choices were set knowing the earlier project, before inspecting the December holdout in this investigation.",
+  "resampling": "Same circular block-5 4000 draws seed 245741. Compare projected versus augmented constraints at the same max-statistic critical value, as well as the original six-box intersection.",
+  "heldout": "After Nov 25 (the last snapshot seen in earlier work), through Dec 10 inclusive (last completed market day before this experiment). Historical new-to-project data, not a live forecast.",
+  "paired_indicator": "Same-day target ETF 159221 official total NAV log loss; unit loading in log ratio, residual = feeder log loss minus ETF log loss. No assumed exact weight in the fund.",
+  "transfer_margin_log_percentage_points": 0.25,
+  "tracking_calibration_end": "2026-09-07",
+  "power": "single-thread numerical work; no monitoring"
+}

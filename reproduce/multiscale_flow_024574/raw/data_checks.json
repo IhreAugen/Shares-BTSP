@@ -1,0 +1,33 @@
+{
+  "first": "2025-08-05",
+  "last": "2026-12-10",
+  "returns": 327,
+  "fund": {
+    "official": "https://www.jsfund.cn/Services/cn/jsp/product/NavHistory.jsp?FundCode=024574&SiteID=1",
+    "vendor": "https://fund.eastmoney.com/pingzhongdata/024574.js?v=20261211",
+    "official_sha256": "0ec1e75f5e2a0613e6fa817538b8dc486b9dfa04322aeb69f176681552dc41ec",
+    "vendor_sha256": "dd4a1c78508d206707c92f79eb55a7077e510038e4c55a1b06225499ac209c0b",
+    "matching_unit_and_cumulative_NAVs": 328,
+    "cash_per_unit": {
+      "2025-11-14": "33/10000",
+      "2026-02-13": "27/5000"
+    },
+    "max_vendor_return_difference_in_pp": 0.004991624790619766
+  },
+  "etf": {
+    "official": "https://www.jsfund.cn/Services/cn/jsp/product/NavHistory.jsp?FundCode=159221&SiteID=1",
+    "vendor": "https://fund.eastmoney.com/pingzhongdata/159221.js?v=20261211",
+    "official_sha256": "ed3315f7b9ef2906d9daf30c98dc2e05363ed459ad9a09a5fee4e8792df2d20e",
+    "vendor_sha256": "69e496e145d914f0499820c0bfcaa6f51161a29e4a34c1526df0c33bb60a387b",
+    "matching_unit_and_cumulative_NAVs": 328,
+    "cash_per_unit": {
+      "2025-10-22": "7/400",
+      "2026-01-19": "119/10000",
+      "2026-04-15": "9/1250",
+      "2026-07-15": "37/5000",
+      "2026-10-21": "41/2000"
+    },
+    "max_vendor_return_difference_in_pp": 0.00499151103565365
+  },
+  "original_49_match": true
+}

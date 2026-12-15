@@ -1,0 +1,34 @@
+{
+  "024574_六矩分块bootstrap与收盘核验_20261125.zip": {
+    "members": 25,
+    "sha256": "d250df0dd4611e6dd23020f5facd941b373031d19dbc996c644d12657b291241"
+  },
+  "024574_基金ETF联合bootstrap与样本外检验_20261211.zip": {
+    "members": 41,
+    "sha256": "d7437a4be17d7bda681fbee95c793b45504e329d4d2615fa84658264d7df14c7"
+  },
+  "024574_多尺度混合矩与资金流检验_20261212.zip": {
+    "members": 443,
+    "sha256": "8fbc98bc35d280dd7a260be0fc72eb882e6e438f6ecd8a012d705a83a549091d"
+  },
+  "024574_指标等式与随机噪声约束_20261211.zip": {
+    "members": 31,
+    "sha256": "6c9e3a7cd0b4eeeb702a79cf5545b8c3184a829baca5fb7d18eedead4ac773c6"
+  },
+  "024574_时滞矩阵与公开因子复算_20261211.zip": {
+    "members": 132,
+    "sha256": "e761d590e8350441e0b159bf10497f42347ec1210275507c2b7adad60527fb49"
+  },
+  "024574_联合矩与样本外检验_20261125.zip": {
+    "members": 22,
+    "sha256": "73be09d43197a58d695dae5e4ae19f5b1e3fd5f9a7bf47c22ecab7fd1cf47f3e"
+  },
+  "024574_走势预报与跨股票信号检验_20261211.zip": {
+    "members": 84,
+    "sha256": "51d790833d8d1ab0341b1e719967feef3d52df6bff339f2b550b60cefbdf4f4a"
+  },
+  "fcf_bootstrap_baseline_024574_v0.2_audited.zip": {
+    "members": 49,
+    "sha256": "5c8b39084fcf1ecc6e909058c053dd98bea237a9f1a5675ad1101ea0cc56d159"
+  }
+}

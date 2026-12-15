@@ -1,0 +1,9 @@
+[
+  {
+    "scenario": "break_after_training",
+    "rep": 4,
+    "h": 5,
+    "initial_error": "SolverError(\"Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.\")",
+    "recovered_with": "SCS"
+  }
+]

@@ -1,0 +1,177 @@
+{
+  "totals": {
+    "n_fits": 3790,
+    "training_rows": 894600,
+    "forecasts": 18503,
+    "flags": 119906,
+    "frozen": {
+      "predictions": 2784,
+      "max_abs_diff_pp": 1.0658141036401503e-14
+    },
+    "max_label_error": 1.4210854715202004e-14
+  },
+  "panels": {
+    "fund_strict_1": {
+      "n_fits": 34,
+      "training_rows": 4284,
+      "forecasts": 163,
+      "max_label_error": 1.071365218763276e-14
+    },
+    "fund_strict_5": {
+      "n_fits": 33,
+      "training_rows": 4158,
+      "forecasts": 159,
+      "max_label_error": 1.099120794378905e-14
+    },
+    "fund_strict_10": {
+      "n_fits": 32,
+      "training_rows": 4032,
+      "forecasts": 154,
+      "max_label_error": 1.1102230246251565e-14
+    },
+    "fund_strict_20": {
+      "n_fits": 30,
+      "training_rows": 3780,
+      "forecasts": 144,
+      "max_label_error": 1.1102230246251565e-14
+    },
+    "fund_reference_1": {
+      "n_fits": 37,
+      "training_rows": 4662,
+      "forecasts": 183,
+      "max_label_error": 1.071365218763276e-14
+    },
+    "fund_reference_5": {
+      "n_fits": 36,
+      "training_rows": 4536,
+      "forecasts": 179,
+      "max_label_error": 1.099120794378905e-14
+    },
+    "fund_reference_10": {
+      "n_fits": 35,
+      "training_rows": 4410,
+      "forecasts": 174,
+      "max_label_error": 1.1102230246251565e-14
+    },
+    "fund_reference_20": {
+      "n_fits": 33,
+      "training_rows": 4158,
+      "forecasts": 164,
+      "max_label_error": 1.1102230246251565e-14
+    },
+    "fund_same_day_5": {
+      "n_fits": 33,
+      "training_rows": 4158,
+      "forecasts": 159,
+      "max_label_error": 1.099120794378905e-14
+    },
+    "fund_partial_5": {
+      "n_fits": 36,
+      "training_rows": 4536,
+      "forecasts": 178,
+      "max_label_error": 1.099120794378905e-14
+    },
+    "fund_units_1": {
+      "n_fits": 37,
+      "training_rows": 4662,
+      "forecasts": 183,
+      "max_label_error": 1.071365218763276e-14
+    },
+    "fund_units_5": {
+      "n_fits": 36,
+      "training_rows": 4536,
+      "forecasts": 179,
+      "max_label_error": 1.099120794378905e-14
+    },
+    "fund_units_10": {
+      "n_fits": 35,
+      "training_rows": 4410,
+      "forecasts": 174,
+      "max_label_error": 1.1102230246251565e-14
+    },
+    "fund_units_20": {
+      "n_fits": 33,
+      "training_rows": 4158,
+      "forecasts": 164,
+      "max_label_error": 1.1102230246251565e-14
+    },
+    "stock_strict_1": {
+      "n_fits": 234,
+      "training_rows": 58968,
+      "forecasts": 1123,
+      "max_label_error": 1.2434497875801753e-14
+    },
+    "stock_strict_5": {
+      "n_fits": 234,
+      "training_rows": 58968,
+      "forecasts": 1123,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "stock_strict_10": {
+      "n_fits": 234,
+      "training_rows": 58968,
+      "forecasts": 1123,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "stock_strict_20": {
+      "n_fits": 234,
+      "training_rows": 58968,
+      "forecasts": 1123,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "stock_reference_1": {
+      "n_fits": 266,
+      "training_rows": 67032,
+      "forecasts": 1312,
+      "max_label_error": 1.2434497875801753e-14
+    },
+    "stock_reference_5": {
+      "n_fits": 266,
+      "training_rows": 67032,
+      "forecasts": 1312,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "stock_reference_10": {
+      "n_fits": 266,
+      "training_rows": 67032,
+      "forecasts": 1312,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "stock_reference_20": {
+      "n_fits": 266,
+      "training_rows": 67032,
+      "forecasts": 1312,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "stock_same_day_5": {
+      "n_fits": 234,
+      "training_rows": 58968,
+      "forecasts": 1123,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "stock_partial_5": {
+      "n_fits": 266,
+      "training_rows": 67032,
+      "forecasts": 1302,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "external_strict_5": {
+      "n_fits": 260,
+      "training_rows": 65520,
+      "forecasts": 1276,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "external_same_day_5": {
+      "n_fits": 262,
+      "training_rows": 66024,
+      "forecasts": 1277,
+      "max_label_error": 1.4210854715202004e-14
+    },
+    "external_partial_5": {
+      "n_fits": 288,
+      "training_rows": 72576,
+      "forecasts": 1428,
+      "max_label_error": 1.4210854715202004e-14
+    }
+  }
+}
